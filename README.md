@@ -1,12 +1,18 @@
-# Erdős #151 · Clique transversals through order 66
+# Erdős #151 · Clique transversals through 66 and at order 73
 
 **elcontemplador · 26 December 2026 · Partial results**
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
 
+## Fourteen as a lower-bound target
+
+**Additional research note, internally reviewed.** For $n\ge73$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. In particular the proposed bound holds at **order 73**, using Kolodyazhny's triangle-free example. The argument allows four-cliques. It does not settle all the orders between 66 and 73.
+
+[Proof](level14/README.md) · [Final case](level14/DEGREE13.md) · [Check the Ramsey example](level14/order73.py) · [Resumen en español](level14/RESUMEN.md)
+
 ## Triangle-free certificates from order 61
 
-**New note, internally checked.** In every graph of order at least 61 where at most twelve vertices can be left unpicked, a triangle-free spanning subgraph exists containing an edge of every original nontrivial maximal clique. This yields
+**Internally checked.** In every graph of order at least 61 where at most twelve vertices can be left unpicked, a triangle-free spanning subgraph exists containing an edge of every original nontrivial maximal clique. This yields
 $$
 \tau(G)\le n-\min\{H(n),13\}
 $$
