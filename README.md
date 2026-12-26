@@ -16,8 +16,9 @@ where $H(n)$ is the least independence number among triangle-free graphs of orde
 already gives a different argument for $n<R(3,13)$, covering this
 numerical range with the known Ramsey input. We missed it at first
 and thank the [Erdős Problem a Day reviewer](https://erdosproblemaday.com/submission/5jroao)
-for the reference. The proposed contribution here is the structural
-reduction above. See [credit and scope](SOURCES.md).
+for the reference. Their triangle-free certificates also imply the structural conclusion
+wherever they apply. Our contribution is an alternative proof using
+coordinated deletions and an exchange. See [credit and scope](SOURCES.md).
 
 [Read the reduction](PROOF.md) · [Derive the corollary](COROLLARY.md) · [Sources and credit](SOURCES.md) · [Resumen en español](RESUMEN.md) · [Research log](RESEARCH.md)
 
@@ -52,6 +53,14 @@ all four programs and independently enumerated the link cases.
 They reported that the earlier sections and the external Lean
 results still needed separate consideration. A second reading
 was announced. This describes the first review only.
+
+## Supplement at order 63
+
+An [alternative proof from order 63](next/CAP13.md) treats graphs with
+free number at most twelve. It includes a [short colouring argument](next/CORE9.md)
+and [mixed edge bounds](next/MIXED9.md). 21ybv already reports a stronger
+conclusion at this threshold. This supplement was checked internally and
+is outside the scope of the linked review.
 
 ## How this was prepared
 

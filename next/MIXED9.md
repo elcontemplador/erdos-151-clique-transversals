@@ -1,0 +1,27 @@
+# Paying for support edges at free number nine
+
+All concepts and numbered sections below refer to [the order-53 argument](../PROOF.md). We use the [triangle colouring proposition](CORE9.md) and [Tables 3 and 5 of Goedgebeur and Radziszowski](https://www.cs.rit.edu/~spr/PUBL/e3k12.pdf#page=10). We use $T_9=36$ and $T_{10}=41$ as sufficient thresholds for free sets. To check these two facts directly, suppose $\beta\le8$ at order 36 or $\beta\le9$ at order 41. Minimize by ordinary safe deletion. A remaining clique of size at least four gives order at most 30 or 38 respectively, by §3. Hence the graph is $K_4$-free, and the triangle colouring proposition applies. Keeping a colour on the triangle edges as in §2 contradicts $R(3,9)=36$ or [Angeltveit's $R(3,10)\le41$](https://arxiv.org/abs/2401.00392), respectively.
+
+**Lemma.** Let $R$ be $K_5$-free, partitioned into $A,B$, with $R[B]$ containing no four-clique. Suppose every set avoiding all maximal cliques of size at least two meeting $A$ has size at most nine. Then $r=|R|\le40$ and
+$$
+e_R(A)+e_R(A,B)\ge f(r),\qquad f(38)=139,\quad f(39)=151,\quad f(40)=161
+$$
+at the three indicated orders.
+
+*Proof.* The order bound follows from $\beta(R)\le9$. Minimize edges in a spanning graph $H\subseteq R$ such that every hit of $R$ contains a hit of $H$, where hits are maximal cliques of size at least two meeting $A$. Then a set avoiding the hits of $H$ has size at most nine. In particular $\Delta(H)\le\beta(H)\le9$. Each four-clique meets $A$.
+
+**A smaller instance.** For the same assumptions with nine replaced by six, the mixed count at order 22 is at least 60. To see this, take the same minimum graph. The signature argument in §4 gives $W\ge6$ for any four-clique. The support bound in §3 gives $22+6\le4+(T_4-1)+3\cdot3=21$, impossible. Thus the graph is $K_4$-free. It has the edge colouring of §2 since its maximum degree is at most six. For each vertex in $B$, deleting it and all its neighbours in $A$ must leave fewer than $T_6=18$ vertices, as a free six-set there could accept that vertex without creating a hit. It has at least four neighbours in $A$ and at most two in $B$. The edge payment argument of §4 therefore applies. More explicitly, $m$ internal edges of $B$ incident with $u$ vertices have $m\le u$, are all in triangles, and force at least two triangle edges to $A$ at each such vertex. Retaining the less frequent colour on triangle edges removes at least $m$ edges and leaves independence number at most six. Table 3 gives the lower bound 60.
+
+**Four-cliques at order at least 38.** If $Q$ is such a clique in $H$, its support sizes are at most six. By §4 we have $W\ge6$. For a support $S_i$ at anchor $i$, any set in $Z\cup S_i$ avoiding the hits relative to $Z$ accepts the other three anchors to give a free set in $H$, since any clique using those anchors or contained in $S_i$ extends to $i$. Thus $z+|S_i|\le22$. The support inequality gives $r+6\le4+22+3\cdot6=44$. The only possibility is $r=38$, $W=6$, all four supports of size six and $z=16$. Indeed the bound uses the three other supports, for each choice of $i$. Since $H$ is $K_5$-free each $S_i$ contains no four-clique. The smaller instance applied four times gives $4e+X\ge240$, where $e=e_H(Z)$ and $X=\sum_i e_H(Z,S_i)$.
+
+Apply the §5 degree budget in $H$ at free number nine with zero deficits. It uses only free sets and degrees. With $t$ triple traces, $C$ the repeated crossing count and $12+t$ singletons, it gives
+$$
+4e+X\le(2\cdot9-8)\cdot16+2C+12+2t=172+2C+2t.
+$$
+A shared vertex has at most six neighbours in $Z$ by the residual degree bound. A triple vertex has at most four, since its three adjacent anchors must have distinct neighbourhoods outside their triangle in its link. Otherwise two are adjacent twins, and we may delete one incident edge, dropping the twin outside $A$ if exactly one twin is in $A$. The proof in §4 shows that this preserves hits. Distinct binary signatures need two additional vertices outside $Z$. Thus $C\le36-4t$, contradicting the preceding inequalities whenever $t>0$.
+
+If $t=0$, there is just one vertex per pair. Indeed an uncovered pair could be deleted, retaining a maximal face meeting $A$ in $Q$. For pair $ij$ with its unique vertex $p$, the only possible lost hits are $Q$ and $ijp$. A face of $Q$ meeting $A$ would survive. So $ijp$ must be a hit and at least one of $ip,jp$ meets $A$. Every such edge must have a further extension, since deleting $ij$ must fail to preserve the hits. Hence $p$ has at least one support neighbour, and at most five neighbours in $Z$ by the residual degree bound. Now $C\le30$, again impossible.
+
+**The mixed count.** The graph $H$ is now $K_4$-free and has the triangle colouring. For any two vertices of $B$, deleting both and their neighbours in $A$ must leave fewer than $T_8=28$ vertices. Otherwise a free eight-set there could accept both while avoiding all hits. Thus their combined degrees in $B$ are at most $18-(r-29)\le9$. If $u$ vertices are incident to $m$ edges within $B$, we have $m\le2u$. In fact if their largest internal degree is at most five, at most one exceeds four, giving $2m\le4u+1$. If it is at least six all other internal degrees are at most three, and the largest is at most $u-1$.
+
+Exactly as in §4, all $m$ edges are in triangles, and at each incident vertex at least two edges to $A$ are in triangles. The colouring drops at least $m$ edges, leaving a triangle-free graph with independence number at most nine. Applying Table 5 proves the assertion.

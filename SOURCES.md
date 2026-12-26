@@ -18,12 +18,22 @@ implication for 60 under $R(3,13)\ge61$. The 60-vertex witness
 cited below gives that input. The [first external reading](https://erdosproblemaday.com/submission/5jroao)
 pointed out this work after our initial submission.
 
-Our [corollary](COROLLARY.md) gives another derivation of this range.
-The statement we propose for separate consideration is the spanning
-reduction preserving **every** free set in the subgraph, including
-the use of proper subsets of supports and the coordinated deletions
-in [the proof](PROOF.md). We have not audited 21ybv's proof in full.
-Neither priority nor human peer review is asserted for our argument.
+**Overlap with the structural conclusion.** Section 1 of that draft calls a
+triangle-free spanning subgraph meeting every original nontrivial maximal
+clique in an edge a certificate. In such a graph the free sets are exactly
+the independent sets, all of which are free in the original graph. Thus a
+certificate implies the spanning conclusion of our §1. The setup of their
+§3 assumes $n\ge R(3,k)$, but the estimates in their §8 appear to use only
+$n\ge53$ and $\beta\le11$ to contradict absence of a certificate. We have
+not checked all the inputs to that proof. We do not claim priority for
+either the numerical range or the existence of the reduction.
+
+What we offer is an alternative argument via coordinated deletions,
+the mixed estimate for proper subsets of supports and the exchange in
+[§9](PROOF.md). The structural proof here does not use a theorem on
+two-colouring graphs with at most three triangles per edge or enumerate
+the colourings at two endpoints. The separate [corollary](COROLLARY.md)
+uses the four-clique-free results cited below.
 
 ## Work this note builds on
 

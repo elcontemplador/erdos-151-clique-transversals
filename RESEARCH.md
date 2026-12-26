@@ -32,3 +32,17 @@ the December preprint's title, abstract, date and byline against
 corrected the descriptions of the consequence. The order-53 gap was
 specific to the approach we followed. No priority claim is made for
 the bound through 60.
+
+On reading §§1, 3 and 8 of 21ybv more closely, we found the certificate
+conclusion there appears to subsume the structural one here as well.
+See [sources](SOURCES.md) for the exact implication and the difference
+between the setup in §3 and the estimates in §8. We focus on the
+argument and its reusable lemmas.
+
+**Further exploration.** An [internally reviewed extension](next/CAP13.md) of the deletion proof
+works at order 63 with free number at most twelve. However, the
+[earlier project summary](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/151/MAIN_THEOREM.md)
+already reports triangle-free certificates whenever $n-m\ge3k-17$
+and $m$ forces a free $(k-3)$-set. Taking $k=13,m=41$ also gives
+63. We set aside a separate submission at that order. The concrete
+remaining targets for our method are orders 61 and 62.
