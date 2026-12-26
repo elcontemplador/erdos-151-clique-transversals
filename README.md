@@ -1,8 +1,29 @@
-# Erdős #151 · A spanning reduction from order 53
+# Erdős #151 · Clique transversals through order 66
 
-**elcontemplador · 26 December 2026 · Partial result**
+**elcontemplador · 26 December 2026 · Partial results**
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
+
+## Triangle-free certificates from order 61
+
+**New note, internally checked.** In every graph of order at least 61 where at most twelve vertices can be left unpicked, a triangle-free spanning subgraph exists containing an edge of every original nontrivial maximal clique. This yields
+$$
+\tau(G)\le n-\min\{H(n),13\}
+$$
+for all finite simple graphs, where $H(n)$ is the least independence number among triangle-free graphs of order $n$. In particular the proposed bound holds for every $n<R(3,14)$, hence through 66. The least order guaranteeing that thirteen vertices can be left unpicked is $R(3,13)$. The proof determines neither Ramsey number. The general problem stays open.
+
+[Theorem and proof](threshold/THIRTEEN.md) · [Local lemma](threshold/LOCAL.md) · [Checks](threshold/CHECKS.md) · [Predecessors](threshold/CREDIT.md) · [Resumen en español](threshold/RESUMEN.md)
+
+Orders **61 and 62 for unrestricted graphs** motivate this note. Exten298 treated this level for graphs with no four-clique. A result recorded by 21ybv gives the unrestricted certificate from order 63 with the published Ramsey upper bound. See the [detailed credits](threshold/CREDIT.md) for overlap. The new proof includes the preceding levels independently. To check the finite parts with standard Python 3.10+ run
+
+~~~sh
+python3 -I -B threshold/links13.py
+python3 -I -B threshold/ramsey.py
+~~~
+
+The [previous external review](https://erdosproblemaday.com/submission/5jroao) concerns the separate order-53 argument below.
+
+## Earlier spanning reduction from order 53
 
 The step we propose is a **spanning reduction**. In any graph of order at least 53 where at most eleven vertices can be left unpicked, edges can be deleted to obtain a $K_4$-free graph such that every transversal of the new graph still works in the original.
 
@@ -22,7 +43,7 @@ coordinated deletions and an exchange. See [credit and scope](SOURCES.md).
 
 [Read the reduction](PROOF.md) · [Derive the corollary](COROLLARY.md) · [Sources and credit](SOURCES.md) · [Resumen en español](RESUMEN.md) · [Research log](RESEARCH.md)
 
-## Fast route for a reviewer
+### Fast route for the order-53 proof
 
 1. The [earlier research archive](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/README.md) already gives written arguments through 52 and at 54–60. Its [order-53 calculation](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/MIXED53.md) leaves three possible types around a four-clique. Sections 2–6 of our proof reconstruct the inputs with a smaller projection test. The five edge minima are the published entries of [Table 4](https://www.cs.rit.edu/~spr/PUBL/e3k12.pdf#page=11).
 2. For the proposed advance start at the last three cases of section 6. Sections 7–8 coordinate several edge removals around a four-clique. Section 9 exchanges a shared neighbour for two exclusive ones and bounds the same quantity from below by 402 and from above by 396.
@@ -44,7 +65,7 @@ python3 -I -B example.py
 
 The counts differ because the audit keeps all labellings. The scripts verify specific finite lemmas. The argument connecting them is written mathematics. The [corollary](COROLLARY.md) also uses prior Lean results whose statements and dependencies are linked separately.
 
-## External review
+### External review of the order-53 proof
 
 [Erdős Problem a Day](https://erdosproblemaday.com/submission/5jroao)
 upgraded its assessment of [43af857](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/43af857a9dd1a0fab4e9fe2de9bbce34f7ce4f3d)

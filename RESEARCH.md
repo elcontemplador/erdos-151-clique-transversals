@@ -64,3 +64,45 @@ in §§3 and 5. The open-neighbourhood bound excludes clique sizes
 above twelve. The extra saving in the repeated crossings works
 independently of the size of the zero-trace set. The tabulated
 inequalities only use it at $z=26$.
+
+## Level thirteen · 26 December 2026
+
+**Target.** We sought a certificate in the two unrestricted orders
+left by the order-63 result, 61 and 62. The [new proof](threshold/THIRTEEN.md)
+uses a different strategy and also gives all previous levels. See the
+[attribution and comparison](threshold/CREDIT.md) for the roles of
+Exten298, 21ybv, twinkevangelism and other contributors.
+
+**Obstacles and changes.** Attempting to force a four-clique-free
+spanning graph through individual edge deletions gave too little
+slack. We instead exclude only five-cliques, proving the required
+edge prices for the residual graphs using the degree-eight case of
+the local theorem. At order 61 the resulting count would force
+$645\le630$. For the remaining graph we work with a minimal subgraph
+lacking a certificate for its own maximal cliques. The full lists of
+patterns across a common edge allow four-cliques while controlling
+the number of triangles. Grouping half-unit charges by a common
+retained contact improves the pivot bounds. Weighted contacts bound
+the overcount when several exchanges share a witness.
+
+**A failed proof step.** A first version used a claimed uniqueness
+of the connected locally Wagner graph. The [October account](https://erdosproblemaday.com/day/151-k10-the-core-is-locally-wagner)
+gave a counterexample which we [reconstructed](threshold/flags.py).
+We removed the classification entirely. Equality in the incidence
+bound leaves order eight and size twelve at every link. A fresh
+transfer test on all such links gives 163, 87, 12, 0 states.
+
+**Checks.** The two [implementations](threshold/CHECKS.md) agree
+on all 9,941 candidate link types and every state at eight stages.
+The five explicit Ramsey graphs pass the independent-set checks.
+Separate AI reviewers checked the revised local argument and the
+host, pivot, exchange and lower-level arguments. This proof assumes
+the cited Ramsey values and edge minima. There is no claim of
+external verification of this new note here.
+
+**Next mathematical question.** Can the fourteen-vertex guarantee
+be brought down to the actual jump at $R(3,14)$? The
+[order-71 theorem](https://doi.org/10.5281/zenodo.25332928)
+uses the absence of four-cliques. At free number thirteen, formula
+(H) leaves both five- and six-cliques at order 67. The present
+argument alone does not settle those cases.

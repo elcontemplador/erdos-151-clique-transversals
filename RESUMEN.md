@@ -4,6 +4,8 @@ Imagina una reunión. Un grupo cuenta si tiene al menos dos personas, todas se c
 
 El [problema 151 de Erdős](https://erdosproblemaday.com/problem/151) pregunta si, entre todas las redes de un mismo tamaño, siempre hay una de las más difíciles en la que **nunca se conocen tres personas entre sí**.
 
+Para el avance posterior, que alcanza las 66 personas, véase [¿Cuándo podemos dejar a trece personas sin elegir?](threshold/RESUMEN.md).
+
 ## Qué aporta esta propuesta
 
 El [trabajo anterior](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/MIXED53.md) había dejado tres posibilidades alrededor de un grupo de cuatro personas para una reunión de 53. Proponemos una forma de descartarlas. La propuesta permite simplificar esas redes conservando todas las elecciones de representantes que funcionan en la red simplificada. Con otros resultados se obtiene la respuesta afirmativa hasta 60 personas. [21ybv ya había presentado otra demostración](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/151/PROOF_upto60_simple.md) que cubre ese intervalo. Su método también ofrece una simplificación más fuerte cuando se cumplen sus hipótesis. Aportamos una ruta distinta para llegar a la conclusión. El [primer dictamen](https://erdosproblemaday.com/submission/5jroao) nos señaló ese antecedente y comprobó los pasos centrales de nuestra propuesta. El resultado depende de las [cotas y teoremas citados](SOURCES.md). La pregunta para tamaños arbitrarios sigue abierta.
