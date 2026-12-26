@@ -46,3 +46,21 @@ already reports triangle-free certificates whenever $n-m\ge3k-17$
 and $m$ forces a free $(k-3)$-set. Taking $k=13,m=41$ also gives
 63. We set aside a separate submission at that order. The concrete
 remaining targets for our method are orders 61 and 62.
+
+## Review update · 26 December 2026
+
+At 16:11 UTC [Erdős Problem a Day](https://erdosproblemaday.com/submission/5jroao)
+reported **VERIFIED** for the order-53 argument at
+[43af857](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/43af857a9dd1a0fab4e9fe2de9bbce34f7ce4f3d).
+A third reader covered §§2–6. The reviewers report two independent
+readings of every section, an independent implementation reproducing
+the 52, 48, 20, 6, 6 projection counts and the six rows, a check of the
+five published edge minima, and clean Lean builds of the two prior
+results with a bridge to the hypotheses in the corollary. These were
+AI reviews. The order-63 supplement was outside their remit.
+
+The two textual clarifications suggested by the reviewer now appear
+in §§3 and 5. The open-neighbourhood bound excludes clique sizes
+above twelve. The extra saving in the repeated crossings works
+independently of the size of the zero-trace set. The tabulated
+inequalities only use it at $z=26$.

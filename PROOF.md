@@ -46,7 +46,7 @@ With $a=11-q+1$ we have $0\le a$ and $|B_i|\le a$. Any free set in $G[Z\cup B_i]
 $$
 n+W=q+z+\sum_i |B_i|\le q+U_a+(q-1)a .
 $$
-For $5\le q\le12$ this gives $n\le U_a+(q-1)a-q+2\le52$. Hence $\omega(G)\le4$.
+For $5\le q\le12$ this gives $n\le U_a+(q-1)a-q+2\le52$. Since $\Delta(G)\le11$ by the free open neighbourhoods, no clique has size thirteen or more. Hence $\omega(G)\le4$.
 
 Suppose a four-clique remains. Call its members **anchors**, vertices in exactly one support $B_i$ **singletons**, and vertices in two or three supports **shared vertices**. Denote the number of triple traces by $t$. Write
 $$
@@ -126,7 +126,7 @@ Substitution proves (1).
 
 The distinct signatures give $b_i\le6-d_i$ and $\sum_i b_i=32-D-2W+t$. A pair vertex has at most eight neighbours in $Z$ by the residual degree bound. A triple vertex has at most six, since its three adjacent anchors must be distinguished by at least two further vertices of its link outside $Z$, or adjacent twins permit a deletion. Hence $C\le8W-4t$.
 
-At $z=26$ we can subtract another $u$ units from this bound.
+We can subtract another $u$ units from this bound for every $z$. The following table only needs this saving at $z=26$.
 
 * For $t=0$ take $u=6$. On each anchor pair, if two pair vertices are adjacent, either one requires yet another neighbour outside $Z$ distinguishing the anchors in its link. Otherwise the pair needs a blocking triangle, whose third vertex has at least two distinct neighbours besides its anchors outside $Z$.
 * For $t=1$ the three pairs through the omitted anchor need pair vertices. At least two more pair vertices inside the triple distinguish its three signatures. Hence $W\ge7$ and at least $10-W$ of the first three pairs have unique vertices, each needed for a blocking triangle. Take $u=10-W$.

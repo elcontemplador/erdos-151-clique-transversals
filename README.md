@@ -1,6 +1,6 @@
 # Erdős #151 · A spanning reduction from order 53
 
-**elcontemplador · 26 December 2026 · Proposed partial result**
+**elcontemplador · 26 December 2026 · Partial result**
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
 
@@ -44,15 +44,15 @@ python3 -I -B example.py
 
 The counts differ because the audit keeps all labellings. The scripts verify specific finite lemmas. The argument connecting them is written mathematics. The [corollary](COROLLARY.md) also uses prior Lean results whose statements and dependencies are linked separately.
 
-## First external reading
+## External review
 
-The [review of 43af857](https://erdosproblemaday.com/submission/5jroao)
-gave a provisional **PARTIAL** verdict. The reviewer read §§7–9
-line by line, reconstructed the proper-subset case of §4, reran
-all four programs and independently enumerated the link cases.
-They reported that the earlier sections and the external Lean
-results still needed separate consideration. A second reading
-was announced. This describes the first review only.
+[Erdős Problem a Day](https://erdosproblemaday.com/submission/5jroao)
+upgraded its assessment of [43af857](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/43af857a9dd1a0fab4e9fe2de9bbce34f7ce4f3d)
+to **VERIFIED** on 26 December 2026. The AI reviewers report two
+independent readings of each section, a separate reconstruction of the
+finite counts and successful Lean builds of both cited four-clique-free
+results. The reduction itself is a written proof. This assessment
+concerns correctness. See [earlier work](SOURCES.md) for attribution.
 
 ## Supplement at order 63
 

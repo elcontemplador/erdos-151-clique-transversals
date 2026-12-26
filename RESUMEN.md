@@ -26,4 +26,8 @@ Por separado, **ninguna de las treinta conexiones** se puede borrar conservando 
 
 El [programa del ejemplo](example.py) comprueba las 1.024 formas de elegir personas. Antes funcionaban 383 selecciones, después funcionan 234 y todas ellas funcionaban también antes. Esto ilustra la idea de la sección 7. La prueba para 53 vértices necesita además las demás secciones y los dos cálculos exhaustivos.
 
+## Qué se ha comprobado
+
+El 26 de diciembre de 2026, [Erdős Problem a Day](https://erdosproblemaday.com/submission/5jroao) dio el dictamen **VERIFIED** al trabajo sobre 53 vértices. Sus revisores de IA leyeron cada sección por duplicado, repitieron los cálculos y comprobaron en Lean los dos teoremas previos que usamos. Nuestra parte es una demostración escrita. La revisión se refiere a su corrección y deja fuera la ampliación a 63.
+
 [Leer la demostración en inglés](PROOF.md) · [Ver qué se deduce](COROLLARY.md)
