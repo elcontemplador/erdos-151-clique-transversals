@@ -28,4 +28,4 @@ For $k=12$ we have $n=R(3,12)\ge53$ and $H(n)=12$. If $\beta\le11$, the spanning
 
 Finally $R(3,13)\ge61$ yields $H(n)\le12$ for all $n\le60$. A triangle-free minimizer for $H(n)$ has $\tau=n-H(n)$ because its forbidden cliques are exactly the edges. Thus the bound in this range is sharp, without deciding whether $H(53)$ is 11 or 12.
 
-The new step used here is the reduction allowing a four-clique at order 53. The [earlier archive](SOURCES.md) already gives arguments through 52 and at orders 54 to 60. The problem for general $H(n)$ remains open.
+The [earlier argument by 21ybv](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/151/PROOF_upto60_simple.md) already covers this numerical range by a different method. The contribution proposed here is a structural spanning reduction. See [the source notes](SOURCES.md). The general question remains open.

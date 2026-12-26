@@ -1,16 +1,23 @@
-# Erdős #151 · The unrestricted case at 53 vertices
+# Erdős #151 · A spanning reduction from order 53
 
 **elcontemplador · 26 December 2026 · Proposed partial result**
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
 
-The new step we propose is a **spanning reduction**. In any graph of order at least 53 where at most eleven vertices can be left unpicked, edges can be deleted to obtain a $K_4$-free graph such that every transversal of the new graph still works in the original.
+The step we propose is a **spanning reduction**. In any graph of order at least 53 where at most eleven vertices can be left unpicked, edges can be deleted to obtain a $K_4$-free graph such that every transversal of the new graph still works in the original.
 
 Combined with the cited four-clique-free results and Ramsey bounds this gives
 $$
 \tau(G)\le n-\min\{H(n),12\},
 $$
 where $H(n)$ is the least independence number among triangle-free graphs of order $n$. This gives the proposed inequality for **every graph on 53 vertices**, including those containing four-cliques. Together with earlier cases this covers every order through 60. The general question is open. We do not determine the Ramsey number $R(3,12)$.
+
+**Earlier work.** [21ybv's November draft](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/151/PROOF_upto60_simple.md)
+already gives a different argument for $n<R(3,13)$, covering this
+numerical range with the known Ramsey input. We missed it at first
+and thank the [Erdős Problem a Day reviewer](https://erdosproblemaday.com/submission/5jroao)
+for the reference. The proposed contribution here is the structural
+reduction above. See [credit and scope](SOURCES.md).
 
 [Read the reduction](PROOF.md) · [Derive the corollary](COROLLARY.md) · [Sources and credit](SOURCES.md) · [Resumen en español](RESUMEN.md) · [Research log](RESEARCH.md)
 
@@ -35,6 +42,16 @@ python3 -I -B example.py
 | [example.py](example.py) | Illustration on ten vertices. All 30 single-edge deletions fail, a simultaneous deletion of six works on all 1,024 subsets |
 
 The counts differ because the audit keeps all labellings. The scripts verify specific finite lemmas. The argument connecting them is written mathematics. The [corollary](COROLLARY.md) also uses prior Lean results whose statements and dependencies are linked separately.
+
+## First external reading
+
+The [review of 43af857](https://erdosproblemaday.com/submission/5jroao)
+gave a provisional **PARTIAL** verdict. The reviewer read §§7–9
+line by line, reconstructed the proper-subset case of §4, reran
+all four programs and independently enumerated the link cases.
+They reported that the earlier sections and the external Lean
+results still needed separate consideration. A second reading
+was announced. This describes the first review only.
 
 ## How this was prepared
 

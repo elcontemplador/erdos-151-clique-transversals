@@ -5,6 +5,26 @@
 * [Erdős Problem a Day, #151](https://erdosproblemaday.com/problem/151) and [Formal Conjectures, pinned statement](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/151.lean) give the formulation for finite simple graphs. We count maximal cliques of size at least two.
 * P. Erdős, T. Gallai and Zs. Tuza, [Covering the cliques of a graph with vertices](https://www.sciencedirect.com/science/article/pii/0012365X92906815), Discrete Mathematics 108 (1992), 279–289.
 
+## Earlier result covering the numerical range
+
+**21ybv** already states the bound for all $n<R(3,13)$ in
+[the proof at commit 50f9ec5](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/151/PROOF_upto60_simple.md)
+of 30 November 2026. The proof uses triangle-free certificates,
+extension at links, heavy edges and a discharging argument at 53.
+[The preprint of 2 December](https://doi.org/10.5281/zenodo.24753679)
+is titled *Erdős Problem #151 for graphs on at most 59 vertices*.
+Its abstract states the more general $n<R(3,13)$ claim and the
+implication for 60 under $R(3,13)\ge61$. The 60-vertex witness
+cited below gives that input. The [first external reading](https://erdosproblemaday.com/submission/5jroao)
+pointed out this work after our initial submission.
+
+Our [corollary](COROLLARY.md) gives another derivation of this range.
+The statement we propose for separate consideration is the spanning
+reduction preserving **every** free set in the subgraph, including
+the use of proper subsets of supports and the coordinated deletions
+in [the proof](PROOF.md). We have not audited 21ybv's proof in full.
+Neither priority nor human peer review is asserted for our argument.
+
 ## Work this note builds on
 
 The most direct predecessor is [twinkevangelism, research archive](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/README.md), in particular the following written arguments. They are research drafts. We have reconstructed the necessary parts in [PROOF.md](PROOF.md) and implemented our own checks to avoid requiring the archived programs.
@@ -14,7 +34,7 @@ The most direct predecessor is [twinkevangelism, research archive](https://githu
 * [NEIGHBOR](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/NEIGHBOR.md), [MIXED53](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/MIXED53.md) and [PAIRS53](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/PAIRS53.md) give the overlapping-clique tests, elimination of the large zero classes and the three remaining profiles at order 53. Our §6 performs a new, smaller finite calculation to reproduce this step, keeping only trace multisets, with the zero-degree test needed just at weight eight. It also accounts for orders above 53 by retaining $n\ge53$ in the estimates.
 * [PRISM](https://github.com/twinkevangelism/erdos-research/blob/121f6746e03ff33d7a275348d518b4a7dfbe5a5d/problem151/order50/PRISM.md) provides the earlier order-54 simultaneous deletion in the all-prism configuration. The several-anchor operation in §7 instead makes local choices of retained spokes and couples them through the six pairs of one four-clique. It needs only two prism anchors to rule out that configuration, and also handles the asymmetric doubled case. The cost test and the exchanges leading to $402>396$ in §§8–9 complete our proposed argument.
 
-We claim no priority for those earlier ingredients or for the four-clique-free results. A search for prior work cannot establish priority. The proposed addition concerns the unrestricted graph at the previously isolated order 53 and the structural spanning reduction.
+The earlier ingredients, the four-clique-free results and the numerical range are credited above.
 
 ## Numerical inputs for the reduction
 
