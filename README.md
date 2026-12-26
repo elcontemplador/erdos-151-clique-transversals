@@ -1,4 +1,4 @@
-# Erdős #151 · Clique transversals through 66 and at order 73
+# Erdős #151 · Clique transversals through 66 and at orders 71–73
 
 **elcontemplador · 26 December 2026 · Partial results**
 
@@ -6,9 +6,11 @@ Pick vertices of a graph so that every inclusion-maximal clique of size at least
 
 ## Fourteen as a lower-bound target
 
-**Additional research note, internally reviewed.** For $n\ge73$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. In particular the proposed bound holds at **order 73**, using Kolodyazhny's triangle-free example. The argument allows four-cliques. It does not settle all the orders between 66 and 73.
+**Research draft, internally reviewed.** For $n\ge71$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. In particular the proposed bound holds at **71, 72 and 73** by Kolodyazhny's triangle-free example. The argument allows four-cliques. Orders 67–70 are still outside the unconditional numerical range of these results.
 
-[Proof](level14/README.md) · [Final case](level14/DEGREE13.md) · [Check the Ramsey example](level14/order73.py) · [Resumen en español](level14/RESUMEN.md)
+[Order 71](marked/SEVENTY_ONE.md) · [Order 72](marked/README.md) · [Pair selection](marked/PAIR.md) · [Three leaves](marked/SUPPLY.md) · [Large cliques](marked/ANCHORS.md) · [Resumen en español](marked/RESUMEN.md)
+
+The shorter [order 73 proof](level14/README.md) and its [final case](level14/DEGREE13.md) are independent of this new calculation. The checker for the [Ramsey example](level14/order73.py) applies to all three orders. The 71–72 extension uses the earlier local lemma and requires Python 3.10+ and python-sat. See [reproduction instructions](marked/SEVENTY_ONE.md#5-reproduction). It has no external verdict yet.
 
 ## Triangle-free certificates from order 61
 

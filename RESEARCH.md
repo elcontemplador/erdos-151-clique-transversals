@@ -106,3 +106,9 @@ be brought down to the actual jump at $R(3,14)$? The
 uses the absence of four-cliques. At free number thirteen, formula
 (H) leaves both five- and six-cliques at order 67. The present
 argument alone does not settle those cases.
+
+## Further work on 26 December 2026
+
+The [marked argument](marked/SEVENTY_ONE.md) gives the fourteen-level bound from order 71 for unrestricted graphs. It uses the two-centre and three-leaf framework of Carlos Ibáñez Sánchez. The order-72 version keeps independent neighbours. At order 71 the centre can keep some additional neighbours across triangles, using two possible candidates in one exceptional step. The final state transfer removes all 39 dense types in the first pass.
+
+Earlier drafts needed two corrections. For a diamond with one triangle already hit by two outer marks, use an outer edge of the unhit triangle. For the four-cycle exclusion use the degree in $G[N_F(v)]$ to certify the common spokes, while keeping the actual common count to size the exterior reserve. The scripts and corrected arguments received separate internal checks. Neither the order-71 extension nor the order-72 proof has an external verdict here. No claim of priority or of a full solution is made.
