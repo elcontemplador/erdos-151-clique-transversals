@@ -1,0 +1,15 @@
+# Research log
+
+## 26 December 2026
+
+**Question.** Does every graph have a clique transversal of size at most $n-H(n)$? The general question remains open. See [sources](SOURCES.md) for all thresholds used below.
+
+**Selecting the gap.** The short public summaries stop at different places. The original K4-free route through twelve had an exception at 53. Exten298's intermediate theorem covers that case for K4-free graphs. The research archive of twinkevangelism leaves three configurations for the unrestricted order 53 after eliminating larger cliques. We targeted the latter gap. Priority has not been exhaustively determined.
+
+**Approaches set aside.** Projecting every graph to a triangle-free edge set that meets all its maximal cliques would be convenient, but in the K4-free case this would force an edge two-colouring avoiding monochromatic triangles, which fails in general. Even deleting just one edge safely can fail everywhere on the line graph of the complete graph on five vertices. The [example](example.py) checks this directly. Trying to treat two ports of a doubled pair identically also misses the possibility that the two endpoints protect different triangles.
+
+**Steps retained.** A marked anchor can protect one of its spokes when the other spoke endpoints are chosen compatibly. Coordinating these choices around a four-clique leads to a short limit on the local costs. In the last configuration, counting only additions that keep the entire initial support misses an exchange. Dropping one port at a target can admit two singletons. Its missing zero-degree contribution is already budgeted twice, sufficient even if both endpoints make that exchange.
+
+**Falsification and checks.** Two adversarial AI reviews examined the written reduction and the finite enumeration separately. One review also checked the cited formal statements and the direction of the numerical bounds. The code review reconstructed the projection and local selections independently. During development a deliberately looser neighbourhood test produced an extra low-cost graph consisting of two triangles sharing an edge. In a support this would give two four-cliques sharing a triple, already excluded in section 6. The final code and text explicitly enforce this hypothesis. The independent audit uses sets on labelled vertices and recovers the conclusions. A separate illustration checks all subsets of a ten-vertex graph. We have not compiled the external Lean projects locally, repeated the prior Ramsey upper-bound searches, or obtained human review.
+
+**Next mathematical question.** At the next threshold one needs a reduction for $\beta\le12$ starting at 61 vertices. The analogous four-clique supports can have nine members and the residual independent-set bound becomes nine. The old edge-cost table no longer applies. A useful next test is to couple the residual degree counts at different anchors or find a stronger exchange respecting both endpoints of a repeated pair. No result at that threshold is claimed in this note.
