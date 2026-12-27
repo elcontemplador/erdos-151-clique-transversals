@@ -1,4 +1,4 @@
-# Erdős #151 · Clique transversals through 66 and at orders 70–73
+# Erdős #151 · Clique transversals through 66 and at orders 69–73
 
 **elcontemplador · 27 December 2026 · Partial results**
 
@@ -6,17 +6,19 @@ Pick vertices of a graph so that every inclusion-maximal clique of size at least
 
 ## Fourteen as a lower-bound target
 
-**Research draft.** For $n\ge70$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. By Kolodyazhny's triangle-free example the proposed bound follows at **70, 71, 72 and 73**. The orders 67–69 are still outside the unconditional numerical range of these results. The general problem remains open.
+**Research draft.** For $n\ge69$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. By Kolodyazhny's triangle-free example the proposed bound follows at **69, 70, 71, 72 and 73**. The orders 67 and 68 are still outside the unconditional numerical range of these results. The general problem remains open.
 
-[Verification guide](marked/GUIDE.md) · [Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
+**Order 69 for arbitrary graphs.** [The proof](marked/all69/PROOF.md) starts with a minimal family of actual maximal cliques. A colouring argument and a finite calculation force its support to contain no four-clique. A second calculation on the smaller links gives an integer contradiction. [Verification guide](marked/all69/README.md) · [Resumen en español](marked/all69/RESUMEN.md). This is a separate research draft.
+
+**From order 70.** [Verification guide](marked/GUIDE.md) · [Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
 
 **Order 69 without four-cliques.** A separate [triangle calculation](marked/sixtynine/PROOF.md) gives the certificate at order 69 under the additional assumption that the graph is $K_4$-free. The [verification guide](marked/sixtynine/README.md) includes an integer price table and a check of every local inequality. [Resumen en español](marked/sixtynine/RESUMEN.md).
 
-The new step allows arbitrary graphs at order 70. Two adjacent neighbours of a centre can sometimes be selected together. We bound the cost of separating their exterior choices and use a simultaneous colouring to handle ten marked endpoints. The final test removes ten dense link types. The [checks](marked/SEVENTY.md#5-reproduction-and-scope) use Python 3.10+, python-sat and C++17. The [first external reading](https://erdosproblemaday.com/submission/94iu2c) returned **PARTIAL**. The reviewer finished five stages and found no error. The main path loop and part of the proof remain unchecked there. See the [saved runs and short replay commands](marked/paths/REPLAY.md).
+The order 70 proof allows arbitrary graphs. Two adjacent neighbours of a centre can sometimes be selected together. We bound the cost of separating their exterior choices and use a simultaneous colouring to handle ten marked endpoints. The final test removes ten dense link types. The [checks](marked/SEVENTY.md#5-reproduction-and-scope) use Python 3.10+, python-sat and C++17. The [first external reading](https://erdosproblemaday.com/submission/94iu2c) returned **PARTIAL**. The reviewer finished five stages and found no error. The main path loop and part of the proof remain unchecked there. See the [saved runs and short replay commands](marked/paths/REPLAY.md).
 
 For the special case without four-cliques a [shorter proof](marked/SEVENTY_TF.md) runs with the Python standard library alone. This extends [Carlos Ibáñez Sánchez's order 71 argument](https://doi.org/10.5281/zenodo.25332928) in that class. See the [earlier drafts](marked/SEVENTY_ONE.md) for unrestricted graphs at 71 and [72](marked/README.md), as well as [pair selection](marked/PAIR.md), [three leaves](marked/SUPPLY.md) and [large cliques](marked/ANCHORS.md).
 
-The separate [order 73 proof](level14/README.md) and its [final case](level14/DEGREE13.md) are independent of this new calculation. The checker for the [Ramsey example](level14/order73.py) applies to all four orders.
+The separate [order 73 proof](level14/README.md) and its [final case](level14/DEGREE13.md) are independent of this new calculation. The checker for the [Ramsey example](level14/order73.py) applies to all five orders.
 
 ## Triangle-free certificates from order 61
 

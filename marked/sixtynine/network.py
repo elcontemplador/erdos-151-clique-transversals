@@ -76,7 +76,7 @@ def affected(L, s):
     return tuple(tuple(r for r in triples(L, s) if i in r[0]) for i in range(len(L)))
 
 
-def prune(z, opts, colour):
+def prune(z, opts, colour, labels=labels):
     s, L, A, _ = z
     if not all(opts):
         return None
@@ -110,7 +110,7 @@ def prune(z, opts, colour):
     return tuple(result)
 
 
-def basic(rows):
+def basic(rows, labels=labels, compatible=compatible):
     types = {a for z in rows for a in labels(z)}
     options = {a: frozenset(b for b in types if compatible(a, b)) for a in types}
     live = {z: tuple(options[a] for a in labels(z)) for z in rows}
@@ -119,7 +119,7 @@ def basic(rows):
             keep = {}
             rev = defaultdict(set)
             for z, t in live.items():
-                proposal = prune(z, t, colour)
+                proposal = prune(z, t, colour, labels)
                 if proposal:
                     keep[z] = proposal
                     for a, items in zip(labels(z), proposal):
@@ -134,7 +134,8 @@ def basic(rows):
 
 
 class Network:
-    def __init__(self, live):
+    def __init__(self, live, labels=labels):
+        self.labels = labels
         # First use our profile, the current opposite list and the three-page test.
         types = {}
         R = {}
@@ -201,7 +202,7 @@ class Network:
         strict = [all(self.kinds[j] > 1 for j in M) for M in self.mates]
         keep = {}
         for z, row in self.index.items():
-            opts = prune(z, tuple(choice[k] for k in row), True)
+            opts = prune(z, tuple(choice[k] for k in row), True, self.labels)
             if not opts:
                 continue
             hard = sum(1 << i for i, k in enumerate(row) if self.info[k][0] == 3 and strict[k])
@@ -218,23 +219,24 @@ class Network:
         )
 
 
-def settle(live):
+def settle(live, labels=labels):
     while True:
-        graph = Network(live)
+        graph = Network(live, labels)
         after = graph.revise()
         if live == after:
             return graph
         live = after
 
 
-def build(rows):
-    live = basic(rows)
-    graph = settle(live)
+def build(rows, labels=labels, compatible=compatible):
+    """Optional labelling and compatibility rules also support the general order-69 proof."""
+    live = basic(rows, labels, compatible)
+    graph = settle(live, labels)
     live = graph.revise()
     report("After matching", len(live))
     live = {z: t for z, t in live.items() if check(z[2], graph.forced(z))}
     report("After two stars", len(live))
-    graph = settle(live)
+    graph = settle(live, labels)
     report("Stable network", len(graph.index), len(graph.info), sum(map(len, graph.mates)))
     return graph
 

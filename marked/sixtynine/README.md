@@ -2,7 +2,7 @@
 
 [The proof](PROOF.md) · [Integer prices](prices.txt) · [The result for all graphs from order 70](../GUIDE.md) · [Resumen en español](RESUMEN.md)
 
-**Scope.** The extra hypothesis here is that the host contains no four-clique. The result for arbitrary graphs at order 70 has a separate proof. Neither argument establishes the full conjecture of [Erdős #151](https://erdosproblemaday.com/problem/151).
+**Scope.** The extra hypothesis here is that the host contains no four-clique. For arbitrary graphs see the [new order-69 calculation](../all69/README.md) and the [separate argument from order 70](../GUIDE.md). None of these arguments establishes the full conjecture of [Erdős #151](https://erdosproblemaday.com/problem/151).
 
 ## What the computation establishes
 

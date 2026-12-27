@@ -55,7 +55,12 @@ def restrictions(choices):
     return table
 
 
-def inventory(G, choices, cover, tests):
+def inventory(G, choices, cover, tests, page_key=None):
+    def lookup(t, A, i, B, j):
+        # The general proof distinguishes a possible extra host edge on the pages.
+        prefix = () if page_key is None else (page_key(G.info[t]),)
+        return tests[prefix + (A, i, B, j)]
+
     @lru_cache(None)
     def tag(z, i, x):
         A = z[2]
@@ -87,15 +92,15 @@ def inventory(G, choices, cover, tests):
         B, j, m = b[-1]
         if k >= 0 and m >= 0 and k != m:
             return False
-        if k >= 0 and (0, k) not in tests[A, i, B, j]:
+        if k >= 0 and (0, k) not in lookup(a[2], A, i, B, j):
             return False
-        if m >= 0 and (0, m) not in tests[B, j, A, i]:
+        if m >= 0 and (0, m) not in lookup(b[2], B, j, A, i):
             return False
         return True
 
-    def extra(Bjp, p, r):
+    def extra(Bjp, p, r, t):
         B, j, m = Bjp
-        return (r, p) in tests[X, 8, B, j]
+        return (r, p) in lookup(t, X, 8, B, j)
 
     states = set()
     for z, options in choices.items():
@@ -123,7 +128,7 @@ def inventory(G, choices, cover, tests):
             if A == X:
                 for r in (1, 2, 3):
                     a, p, S = row[8]
-                    terms = [(8, frozenset(b for b in S if extra(b[-1], p, r)))]
+                    terms = [(8, frozenset(b for b in S if extra(b[-1], p, r, b[2])))]
                     for i in range(4):
                         exceptions = frozenset(
                             b

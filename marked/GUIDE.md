@@ -6,7 +6,7 @@ Read [SEVENTY](SEVENTY.md) as the main proof. For every $n\ge70$ it gives a tria
 $$
 \tau(G)\le n-\min\{H(n),14\}.
 $$
-The extra input $H(73)\le14$ gives the proposed inequality at orders **70, 71, 72 and 73** by taking induced subgraphs. There is no claim here that $H(73)=14$. The [earlier result](https://erdosproblemaday.com/submission/jnk52w) covers orders through 66. Orders 67–69 and the full question remain outside the coverage of these results.
+The extra input $H(73)\le14$ gives the proposed inequality at orders **70, 71, 72 and 73** by taking induced subgraphs. There is no claim here that $H(73)=14$. The [earlier result](https://erdosproblemaday.com/submission/jnk52w) covers orders through 66. A separate [order-69 draft](all69/README.md) addresses that order for arbitrary graphs. Orders 67 and 68 and the full question remain outside these results.
 
 ## One route for every order in the theorem
 
