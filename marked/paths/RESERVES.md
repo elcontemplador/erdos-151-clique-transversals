@@ -153,7 +153,7 @@ Only three leaves and their complements are paid for, since the decision is made
 
 ## Reproduction
 
-After [PAIR](../PAIR.md), [SUPPLY](../SUPPLY.md) and [PAIRS](PAIRS.md), run
+After [PAIR](../PAIR.md), the [four-cycle test](../SUPPLY.md#2-one-reserve) of SUPPLY with $\texttt{python3 -I -B ../supply.py --cycle-only}$ and [PAIRS](PAIRS.md), run the following from the directory of this note.
 
 ~~~sh
 python3 -I -B twosets.py

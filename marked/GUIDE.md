@@ -38,4 +38,4 @@ On Windows give the binary the name $\texttt{close.exe}$. [The driver](reproduce
 | finish | [Link generation and transfer](paths/dense70.py) | $(525,10372,10)\to(186,3796,0)$ in the first round |
 | example | [Kolodyazhny's graph](../level14/order73.py) | No triangles, 246,029 independent 14-sets and zero 15-sets |
 
-For a first read one can run $\texttt{python3 -I -B marked/reproduce.py links example}$. The paths, reserves and finish stages take most of the time. The logical implications in the proof and the external Ramsey inputs require a separate reading. This result is computer-assisted and has no external verdict yet.
+For a first read one can run $\texttt{python3 -I -B marked/reproduce.py links example}$. We replayed all six stages from a fresh export with $\texttt{--jobs 3}$ on an AMD Ryzen AI Max+ 395 running other computations. Wall time was 38 min 19 s. The paths, reserves and finish stages took about 26, 37 and 26 minutes respectively with overlap. This is a timing example. The logical implications in the proof and the external Ramsey inputs require a separate reading. This result is computer-assisted and has no external verdict yet.
