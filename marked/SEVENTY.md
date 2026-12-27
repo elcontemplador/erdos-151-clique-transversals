@@ -89,12 +89,13 @@ The proof depends on the [preceding checks](SEVENTY_ONE.md#5-reproduction), incl
 ~~~sh
 cd paths
 c++ -std=c++17 -O3 close.cpp -o close
+python3 -I -B controls.py
 python3 -I -B check.py
 python3 -I -B twosets.py
 python3 -I -B four.py
 python3 -I -B dense70.py
 ~~~
 
-Name the executable $\texttt{close.exe}$ on Windows. The wrapper regenerates temporary records for the simultaneous-certificate check. No candidate list or solver transcript is needed as input. For the individual checks and the optional ranges for parallel runs see [PAIRS](paths/PAIRS.md#reproduction) and [RESERVES](paths/RESERVES.md#reproduction).
+Name the executable $\texttt{close.exe}$ on Windows. The short [controls](paths/controls.py) compare the C++ result with direct colouring on 80 small cases, including 60 rejections, and check that three incorrect totals are rejected. The endpoint test must reject an unrestricted six-cycle and pass all nine lists of chord restrictions in RESERVES §1. The main wrapper regenerates temporary records for the simultaneous-certificate check. No candidate list or solver transcript is needed as input. For the individual checks and the optional ranges for parallel runs see [PAIRS](paths/PAIRS.md#reproduction) and [RESERVES](paths/RESERVES.md#reproduction).
 
 This is a computer-assisted research draft. Its new ingredients have not been formally verified or externally refereed. In particular any earlier public verdict concerning a smaller free-number threshold does not cover this extension.
