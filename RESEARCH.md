@@ -128,3 +128,7 @@ The remaining order-70 question for this approach is how to allow four-cliques. 
 [Proof and reproduction](marked/SEVENTY.md). The path selection lemma needs simultaneous certificates when both a marked core of ten points and several ordinary components are possible. Even after extending the library of paths, the naive three-leaf strategy still left obstructions. We separated the two exterior choices at adjacent leaves. In a minimum positive intersection, the omissions made at one leaf also remove points at the other. The limiting pair with identical neighbourhoods cannot occur in a minimum obstruction. Independent four-sets and alternative retained neighbours are also used.
 
 The ten remaining dense types all disappear at the first transfer. This is a finite extension and does not settle the gap at 67–69. The code uses Boolean solvers and direct finite enumeration. The earlier external verdict concerns a different threshold.
+
+## External review of the preceding threshold · 27 December 2026
+
+[Erdős Problem a Day](https://erdosproblemaday.com/submission/jnk52w) checked the threshold-13 proof and independently reproduced the local link calculation at 877f048. The reviewer found no earlier unrestricted claim for orders 61–62 in their search. The [order-53 review](https://erdosproblemaday.com/submission/5jroao) also records a correction of priority in favour of 21ybv. The two verdicts leave the threshold-14 work above outside their scope.

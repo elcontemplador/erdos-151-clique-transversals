@@ -4,6 +4,8 @@ En una reunión dibujamos una línea entre cada dos personas que se conocen. Un 
 
 El [problema 151 de Erdős](https://erdosproblemaday.com/problem/151) pregunta si, entre las redes de un mismo tamaño, siempre hay una de las más difíciles donde **nunca se conocen tres personas entre sí**.
 
+El 27 de diciembre de 2026, [Erdős Problem a Day](https://erdosproblemaday.com/submission/jnk52w) dio el dictamen **VERIFIED**. Su revisor de IA reconstruyó el cálculo local a partir del texto y obtuvo los mismos recuentos en cada paso. Según su búsqueda, los casos de 61 y 62 personas sin restricciones parecen nuevos. La revisión usa como datos las cotas de Ramsey citadas.
+
 ## Qué se obtiene ahora
 
 La respuesta que da esta [demostración](THIRTEEN.md) es afirmativa para todas las redes de **hasta 66 personas**. El resultado previo llegaba a 60. La pregunta general sigue abierta.

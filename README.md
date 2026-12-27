@@ -18,7 +18,7 @@ The separate [order 73 proof](level14/README.md) and its [final case](level14/DE
 
 ## Triangle-free certificates from order 61
 
-**Internally checked.** In every graph of order at least 61 where at most twelve vertices can be left unpicked, a triangle-free spanning subgraph exists containing an edge of every original nontrivial maximal clique. This yields
+**[VERIFIED by Erdős Problem a Day](https://erdosproblemaday.com/submission/jnk52w).** In every graph of order at least 61 where at most twelve vertices can be left unpicked, a triangle-free spanning subgraph exists containing an edge of every original nontrivial maximal clique. This yields
 $$
 \tau(G)\le n-\min\{H(n),13\}
 $$
@@ -33,7 +33,7 @@ python3 -I -B threshold/links13.py
 python3 -I -B threshold/ramsey.py
 ~~~
 
-The [previous external review](https://erdosproblemaday.com/submission/5jroao) concerns the separate order-53 argument below.
+On 27 December 2026 the site's AI reviewer reported an independent reconstruction of the local test and a reading of the written argument at [877f048](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/877f048d8391b319b3247db6256157d9e971e2d9). The reviewer took the published Ramsey inputs as given and did not run the optional SAT audits. The verdict covers this threshold and the corollary through 66. The [previous review](https://erdosproblemaday.com/submission/5jroao) concerns the separate order-53 argument below.
 
 ## Earlier spanning reduction from order 53
 
@@ -86,6 +86,8 @@ independent readings of each section, a separate reconstruction of the
 finite counts and successful Lean builds of both cited four-clique-free
 results. The reduction itself is a written proof. This assessment
 concerns correctness. See [earlier work](SOURCES.md) for attribution.
+The 27 December update credits 21ybv for the earlier statement and
+describes our proof as an alternative route.
 
 ## Supplement at order 63
 

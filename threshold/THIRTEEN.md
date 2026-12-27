@@ -60,4 +60,4 @@ python3 -I -B ramsey.py
 
 The first program proves the finite link lemma. Its last line should be `Link test passed.` The second checks the five lower-bound witnesses for the corollary. The inequalities in the host, pivot and exchange arguments are written proofs. Read [LOCAL](LOCAL.md) for all finite tests, [CHECKS](CHECKS.md) for the independent implementation and [CREDIT](CREDIT.md) for predecessors and dependencies.
 
-The [previous external review](https://erdosproblemaday.com/submission/5jroao) concerns our order-53 argument. The material in this directory goes one level further.
+The [review of this result](https://erdosproblemaday.com/submission/jnk52w) records a **VERIFIED** verdict for [877f048](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/877f048d8391b319b3247db6256157d9e971e2d9). The [previous review](https://erdosproblemaday.com/submission/5jroao) concerns our order-53 argument.
