@@ -4,6 +4,12 @@
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
 
+## Order 70 without four-cliques
+
+[New research draft](marked/SEVENTY_TF.md) · [Marked selections](marked/pairs70.py) · [Final calculation](marked/leaves70.py) · [Español](marked/RESUMEN.md)
+
+For a graph without a four-clique on at least 70 vertices, free number at most thirteen forces a triangle-free certificate. In particular the proposed numerical bound holds for this class at order 70. This extends [Carlos Ibáñez Sánchez's order 71 argument](https://doi.org/10.5281/zenodo.25332928) in the same class. The proof uses the incompatibility of exceptional intersections at several triples of leaves. The [checks](marked/SEVENTY_TF.md#4-reproduction-and-scope) use the Python standard library. The case of an arbitrary graph at order 70 is still open in this work.
+
 ## Fourteen as a lower-bound target
 
 **Research draft, internally reviewed.** For $n\ge71$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. In particular the proposed bound holds at **71, 72 and 73** by Kolodyazhny's triangle-free example. The argument allows four-cliques. Orders 67–70 are still outside the unconditional numerical range of these results.

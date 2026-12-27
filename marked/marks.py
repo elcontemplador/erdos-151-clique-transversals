@@ -9,7 +9,6 @@ import sys
 from itertools import product, combinations, permutations
 from functools import lru_cache
 from collections import Counter
-from pysat.solvers import Solver
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "threshold"))
 from links13 import representative, graphs, cliques, bits, complete, failed, maximal, root_blocks
@@ -419,6 +418,8 @@ def check(t, cap, case, link_filter=False):
             eligible |= e
     n = c + a + b + z
     k = base(t) + p - c + z
+    from pysat.solvers import Solver
+
     host = Solver(name="cadical195")
 
     def deny(*args):
