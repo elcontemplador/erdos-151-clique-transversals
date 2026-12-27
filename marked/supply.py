@@ -43,6 +43,7 @@ def four_cycle():
                     any(a[v] & U and a[v] & V for v in bits(C)),
                     ("possible full four-cycle", a, j, U),
                 )
+    require(tested == 202, "degree-three roots")
     print("spokes with three common neighbours", tested, flush=True)
 
 
@@ -194,4 +195,9 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    if sys.argv[1:] == ["--cycle-only"]:
+        four_cycle()
+    elif not sys.argv[1:]:
+        run()
+    else:
+        raise SystemExit("usage: supply.py [--cycle-only]")

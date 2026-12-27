@@ -8,7 +8,7 @@ Pick vertices of a graph so that every inclusion-maximal clique of size at least
 
 **Research draft.** For $n\ge70$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. By Kolodyazhny's triangle-free example the proposed bound follows at **70, 71, 72 and 73**. The orders 67–69 are still outside the unconditional numerical range of these results. The general problem remains open.
 
-[Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
+[Verification guide](marked/GUIDE.md) · [Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
 
 The new step allows arbitrary graphs at order 70. Two adjacent neighbours of a centre can sometimes be selected together. We bound the cost of separating their exterior choices and use a simultaneous colouring to handle ten marked endpoints. The final test removes ten dense link types. The [checks](marked/SEVENTY.md#5-reproduction-and-scope) use Python 3.10+, python-sat and C++17. The new step has no external verdict yet.
 

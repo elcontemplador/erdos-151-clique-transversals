@@ -27,7 +27,7 @@ The function $\texttt{placements}$ in [profiles.py](profiles.py) tests all these
 
 ## 2. Selecting the leaves
 
-Suppose that $G$ has order 70, maximum degree at most thirteen and no $K_5$. Let $F\subseteq G$ be a spanning subgraph with the fewest edges among those lacking a certificate for their own maximal cliques. Use the local facts of [LOCAL](../../threshold/LOCAL.md) and PAIR. In particular every positive degree in $F$ is at least eight, every edge of $F$ has two nonadjacent common neighbours in $F$, and
+Suppose that $G$ has order at least 70, maximum degree at most thirteen and no $K_5$. Let $F\subseteq G$ be a spanning subgraph with the fewest edges among those lacking a certificate for their own maximal cliques. Use the local facts of [LOCAL](../../threshold/LOCAL.md) and PAIR. In particular every positive degree in $F$ is at least eight, every edge of $F$ has two nonadjacent common neighbours in $F$, and
 $$
  |N_F(i)\cup N_F(j)|\ge12\quad(ij\in E(F)).
 $$
@@ -57,7 +57,7 @@ points when this is nonnegative. Delete $v$, the three leaves, the $d-3-|R|$ oth
 $$
  16+d-|R|+s+b\le29
 $$
-vertices. We plan the drops first, then restrict marks to the vertices actually remaining. A point lost to another leaf can only reduce what is selected. Where a marking condition is used below we ensure it survives all such vertex deletions.
+vertices. At least 41 vertices remain at any of the orders under consideration. We plan the drops first, then restrict marks to the vertices actually remaining. A point lost to another leaf can only reduce what is selected. Where a marking condition is used below we ensure it survives all such vertex deletions.
 
 Apply the ten-set lemma appropriate to the surviving marks. When adding the leaves, a maximal clique through just one of them is blocked by its marks. A clique using both adjacent leaves cannot involve a selected common neighbour by disjointness and the condition on $R$. The edge $ij$ itself extends by $v$. Finally the selected neighbours of $v$ are contained in $K\cup R$. Their spokes are nonbare, every triangle through $v$ using them extends in $G$, and a larger clique through $v$ is impossible on this selection. We have fourteen free vertices.
 
