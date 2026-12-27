@@ -10,6 +10,8 @@ Pick vertices of a graph so that every inclusion-maximal clique of size at least
 
 [Verification guide](marked/GUIDE.md) · [Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
 
+**Order 69 without four-cliques.** A separate [triangle calculation](marked/sixtynine/PROOF.md) gives the certificate at order 69 under the additional assumption that the graph is $K_4$-free. The [verification guide](marked/sixtynine/README.md) includes an integer price table and a check of every local inequality. [Resumen en español](marked/sixtynine/RESUMEN.md).
+
 The new step allows arbitrary graphs at order 70. Two adjacent neighbours of a centre can sometimes be selected together. We bound the cost of separating their exterior choices and use a simultaneous colouring to handle ten marked endpoints. The final test removes ten dense link types. The [checks](marked/SEVENTY.md#5-reproduction-and-scope) use Python 3.10+, python-sat and C++17. The new step has no external verdict yet.
 
 For the special case without four-cliques a [shorter proof](marked/SEVENTY_TF.md) runs with the Python standard library alone. This extends [Carlos Ibáñez Sánchez's order 71 argument](https://doi.org/10.5281/zenodo.25332928) in that class. See the [earlier drafts](marked/SEVENTY_ONE.md) for unrestricted graphs at 71 and [72](marked/README.md), as well as [pair selection](marked/PAIR.md), [three leaves](marked/SUPPLY.md) and [large cliques](marked/ANCHORS.md).

@@ -132,3 +132,11 @@ The ten remaining dense types all disappear at the first transfer. This is a fin
 ## External review of the preceding threshold · 27 December 2026
 
 [Erdős Problem a Day](https://erdosproblemaday.com/submission/jnk52w) checked the threshold-13 proof and independently reproduced the local link calculation at 877f048. The reviewer found no earlier unrestricted claim for orders 61–62 in their search. The [order-53 review](https://erdosproblemaday.com/submission/5jroao) also records a correction of priority in favour of 21ybv. The two verdicts leave the threshold-14 work above outside their scope.
+
+## Order 69 without four-cliques · 27 December 2026
+
+The [calculation](marked/sixtynine/PROOF.md) compares the triangle and edge counts by two routes. In an edge-minimal obstruction the triangle equations have full column rank. To contradict this, a table of directed incidence prices uses the two ends of each edge and the next position in a triangle. Its 442 integers pass 1,218 vertex and 2,734 triangle tests. The smallest strict vertex slack is 41 in units of 1/25,600. [Instructions and dependencies](marked/sixtynine/README.md).
+
+Earlier exploratory filters were too strong. A pair of projected colour patterns on three pages can consist of two incomparable subsets. The calculation now requires two distinct choices when applicable. It also tries all 24 page identifications at four-page edges after a symmetry reduction lost cases. An independent implementation of this step reproduced all 2,047 outcomes across 6,282 pairs of rooted links. A separate computation of the disjunctions reproduced the price inequalities. These are internal checks. No external verdict for this step is claimed.
+
+The remaining obstacle at order 69 is a host with a four-clique. The rank lower bound on the triangle count still holds. Every larger clique with a nonzero edge contains a triangle with that edge, so it receives both signs. A maximal clique with only zero edges survives in the subgraph of zero edges. However, a blue triangle can now extend to a larger clique, and the recolouring tests and the upper bound on the triangle count need new justification.
