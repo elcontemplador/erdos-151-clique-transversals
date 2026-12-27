@@ -65,4 +65,6 @@ To look for another integer table, append $\texttt{--search new-prices.txt}$ to 
 
 ### Review scope
 
+A [complete transcript](replay-log.txt) records a clean export of [f9f6020](https://github.com/elcontemplador/erdos-151-clique-transversals/tree/f9f60205a2c445f1bc875f29643750d69a4e4ce8/marked/all69) on 27 December 2026. Both libraries were compiled afresh with Zig cc at $\texttt{-O3}$ on 64-bit Windows. The full run, including the optional search, took 1,818.7 seconds in our environment with CPython 3.13.17, NumPy 2.5.5 and SciPy 1.18.1. It regenerated all 2,505 triples and the same 324 integer prices. The separate prerequisite checks above are outside this timing.
+
 This result is separate from the [review for orders 70–73](https://erdosproblemaday.com/submission/94iu2c) and the [review of the earlier threshold](https://erdosproblemaday.com/submission/jnk52w). Those verdicts do not apply to the order-69 calculation. A successful replay checks finite assertions. The reductions from arbitrary graphs to those assertions are the subject of the four linked proof sections.
