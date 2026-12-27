@@ -122,3 +122,9 @@ Testing three four-point reserves up to the identifications in the code left 27 
 The first version used two Boolean solvers to check the smaller endpoint problems. The public check branches directly on triangles, and at ten endpoints uses two triangle-free vertex classes. All four main commands run without third-party packages. Extra checks count labelled placements via the seven Venn regions and build links by a different deletion order. These checks are internal. None of the subsequent extensions is part of the original tracker verdict.
 
 The remaining order-70 question for this approach is how to allow four-cliques. They complicate both the marks on exterior neighbours and the argument from repeated supports. The general Erdős problem stays open.
+
+## 27 December · Allowing four-cliques at order 70
+
+[Proof and reproduction](marked/SEVENTY.md). The path selection lemma needs simultaneous certificates when both a marked core of ten points and several ordinary components are possible. Even after extending the library of paths, the naive three-leaf strategy still left obstructions. We separated the two exterior choices at adjacent leaves. In a minimum positive intersection, the omissions made at one leaf also remove points at the other. The limiting pair with identical neighbourhoods cannot occur in a minimum obstruction. Independent four-sets and alternative retained neighbours are also used.
+
+The ten remaining dense types all disappear at the first transfer. This is a finite extension and does not settle the gap at 67–69. The code uses Boolean solvers and direct finite enumeration. The earlier external verdict concerns a different threshold.

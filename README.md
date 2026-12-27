@@ -1,22 +1,20 @@
-# Erdős #151 · Clique transversals through 66 and at orders 71–73
+# Erdős #151 · Clique transversals through 66 and at orders 70–73
 
-**elcontemplador · 26 December 2026 · Partial results**
+**elcontemplador · 27 December 2026 · Partial results**
 
 Pick vertices of a graph so that every inclusion-maximal clique of size at least two contains a picked vertex. How many picks can be necessary? [Erdős #151](https://erdosproblemaday.com/problem/151) asks whether the largest possible minimum on $n$ vertices is attained by a triangle-free graph.
 
-## Order 70 without four-cliques
-
-[New research draft](marked/SEVENTY_TF.md) · [Marked selections](marked/pairs70.py) · [Final calculation](marked/leaves70.py) · [Español](marked/RESUMEN.md)
-
-For a graph without a four-clique on at least 70 vertices, free number at most thirteen forces a triangle-free certificate. In particular the proposed numerical bound holds for this class at order 70. This extends [Carlos Ibáñez Sánchez's order 71 argument](https://doi.org/10.5281/zenodo.25332928) in the same class. The proof uses the incompatibility of exceptional intersections at several triples of leaves. The [checks](marked/SEVENTY_TF.md#4-reproduction-and-scope) use the Python standard library. The case of an arbitrary graph at order 70 is still open in this work.
-
 ## Fourteen as a lower-bound target
 
-**Research draft, internally reviewed.** For $n\ge71$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. In particular the proposed bound holds at **71, 72 and 73** by Kolodyazhny's triangle-free example. The argument allows four-cliques. Orders 67–70 are still outside the unconditional numerical range of these results.
+**Research draft.** For $n\ge70$, every graph with $\beta(G)=n-\tau(G)\le13$ admits a spanning triangle-free certificate. This proves $\tau(G)\le n-\min\{H(n),14\}$ for all graphs in this range. By Kolodyazhny's triangle-free example the proposed bound follows at **70, 71, 72 and 73**. The orders 67–69 are still outside the unconditional numerical range of these results. The general problem remains open.
 
-[Order 71](marked/SEVENTY_ONE.md) · [Order 72](marked/README.md) · [Pair selection](marked/PAIR.md) · [Three leaves](marked/SUPPLY.md) · [Large cliques](marked/ANCHORS.md) · [Resumen en español](marked/RESUMEN.md)
+[Order 70](marked/SEVENTY.md) · [Large cliques](marked/ANCHORS70.md) · [Marked paths](marked/paths/PAIRS.md) · [Three leaves](marked/paths/RESERVES.md) · [Resumen en español](marked/RESUMEN.md)
 
-The shorter [order 73 proof](level14/README.md) and its [final case](level14/DEGREE13.md) are independent of this new calculation. The checker for the [Ramsey example](level14/order73.py) applies to all three orders. The 71–72 extension uses the earlier local lemma and requires Python 3.10+ and python-sat. See [reproduction instructions](marked/SEVENTY_ONE.md#5-reproduction). It has no external verdict yet.
+The new step allows arbitrary graphs at order 70. Two adjacent neighbours of a centre can sometimes be selected together. We bound the cost of separating their exterior choices and use a simultaneous colouring to handle ten marked endpoints. The final test removes ten dense link types. The [checks](marked/SEVENTY.md#5-reproduction-and-scope) use Python 3.10+, python-sat and C++17. The new step has no external verdict yet.
+
+For the special case without four-cliques a [shorter proof](marked/SEVENTY_TF.md) runs with the Python standard library alone. This extends [Carlos Ibáñez Sánchez's order 71 argument](https://doi.org/10.5281/zenodo.25332928) in that class. See the [earlier drafts](marked/SEVENTY_ONE.md) for unrestricted graphs at 71 and [72](marked/README.md), as well as [pair selection](marked/PAIR.md), [three leaves](marked/SUPPLY.md) and [large cliques](marked/ANCHORS.md).
+
+The separate [order 73 proof](level14/README.md) and its [final case](level14/DEGREE13.md) are independent of this new calculation. The checker for the [Ramsey example](level14/order73.py) applies to all four orders.
 
 ## Triangle-free certificates from order 61
 

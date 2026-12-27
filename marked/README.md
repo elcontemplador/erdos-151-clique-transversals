@@ -10,7 +10,7 @@ Thus $\beta(G)\ge\min\{H(n),14\}$ for those orders. In particular the clique-tra
 
 The method extends [Carlos Ibáñez Sánchez's work](https://github.com/Ovidio1988/Erdos-151-Clique-Transversals/blob/f6841df87e0164976f0af35ddb85b86f208aa580/Erdos151.md) for graphs without four-cliques. We allow four-cliques. They complicate the lifting step, but a common neighbour lying on a four-clique can sometimes be retained. The other main inputs are the [local theorem](../threshold/LOCAL.md), [host reduction](../threshold/HOST.md) and their antecedents listed in the [previous credits](../threshold/CREDIT.md). All supplementary calculations here can be made from source.
 
-The [order 71 extension](SEVENTY_ONE.md) builds on this proof. Its [large-clique lemma](ANCHORS.md) and final centre test add to the material below. Both notes remain subject to external review.
+The [order 71 extension](SEVENTY_ONE.md) builds on this proof. Its [large-clique lemma](ANCHORS.md) and final centre test add to the material below. The [order 70 theorem](SEVENTY.md) gives the next step, also for unrestricted graphs. These extensions remain subject to external review.
 
 ## Argument
 

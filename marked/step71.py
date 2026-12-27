@@ -25,7 +25,12 @@ from links13 import (
 )
 
 
-def basic(a):
+# At order seventy the initial spare vertex may be unavailable.
+# These two extra sufficient triples are proved in paths/RESERVES.md.
+ROWS = {0: ((2, 6, 6), (3, 4, 6)), **GOOD}
+
+
+def basic(a, spare=1):
     n = len(a)
     d = [max(q.bit_count(), 2) for q in a]
 
@@ -43,10 +48,10 @@ def basic(a):
                 b, c, e = max(x, v), y, z
             k = size + 1
             if k >= 3:
-                need = k - 2
+                need = k - 3 + spare
                 if need >= 5:
                     return True
-                if any(b >= r and c >= s and e >= t for r, s, t in GOOD.get(need, ())):
+                if any(b >= r and c >= s and e >= t for r, s, t in ROWS[need]):
                     return True
             if walk(mask & ~a[j], k, b, c, e):
                 return True
@@ -55,9 +60,9 @@ def basic(a):
     return walk((1 << n) - 1, 0, 0, 0, 0)
 
 
-def succeeds(a):
+def succeeds(a, spare=1):
     # Basic sets also prune partial graphs at the floor of two.
-    if basic(a):
+    if basic(a, spare):
         return True
     n = len(a)
     for K in combinations(range(n), 3):
@@ -76,9 +81,9 @@ def succeeds(a):
             d = [(a[i] & ~R).bit_count() for i in K]
             if min(d) < 2:
                 return False
-            if R.bit_count() >= 4:
+            if R.bit_count() + spare >= 5:
                 return True
-            row = GOOD[1 + R.bit_count()]
+            row = ROWS[spare + R.bit_count()]
 
             def fits(terms):
                 x, y, z = sorted(terms)
@@ -113,14 +118,14 @@ def succeeds(a):
 
 
 @lru_cache(None)
-def possible_links(n, cap, low):
+def possible_links(n, cap, low, spare=1):
     """Unlabelled K4-free graphs failing the selection test with at most cap edges, minimum degree >= low."""
     if n == 1:
         return {(0,)} if low == 0 and cap >= 0 else set()
     if n * low > 2 * cap:
         return set()
     result = set()
-    for a in possible_links(n - 1, cap - low, max(0, low - 1)):
+    for a in possible_links(n - 1, cap - low, max(0, low - 1), spare):
         degrees = tuple(m.bit_count() for m in a)
         room = cap - sum(degrees) // 2
         triangles = tuple(cliques(a, 3))
@@ -136,7 +141,7 @@ def possible_links(n, cap, low):
                 if any(m & t == t for t in triangles):
                     continue
                 b = tuple(z | (((m >> i) & 1) << (n - 1)) for i, z in enumerate(a)) + (m,)
-                if not succeeds(b):
+                if not succeeds(b, spare):
                     result.add(representative(b))
     return result
 
@@ -145,13 +150,13 @@ def edgecount(a):
     return sum(t.bit_count() for t in a) // 2
 
 
-def candidates(g):
+def candidates(g, *, labelled=False):
     """Keep every spanning subgraph with >=14 edges and the spoke condition."""
     edges = [tuple(bits(e)) for e in cliques(g, 2)]
 
     def walk(a, left, start):
         if all(not complete(a, row) for row in a):
-            yield representative(a)
+            yield a if labelled else representative(a)
         if not left:
             return
         for j in range(start, len(edges)):
@@ -187,8 +192,7 @@ def all_dense():
         yield from output
 
 
-def main():
-    dense = dict(all_dense())
+def transfer(dense):
     # The low-edge links include every link of order eight, however dense.
     links, live = enumerate_links()
     for a, states in dense.items():
@@ -209,6 +213,10 @@ def main():
         live = new
     require(not live.keys() & dense.keys(), "a dense link still survives")
     print("Every link of order at least nine has at most thirteen edges.")
+
+
+def main():
+    transfer(dict(all_dense()))
 
 
 if __name__ == "__main__":

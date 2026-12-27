@@ -4,7 +4,7 @@ Imagina una reunión. Un grupo cuenta si tiene al menos dos personas, todas se c
 
 El [problema 151 de Erdős](https://erdosproblemaday.com/problem/151) pregunta si, entre todas las redes de un mismo tamaño, siempre hay una de las más difíciles en la que **nunca se conocen tres personas entre sí**.
 
-Para el avance posterior, que alcanza las 66 personas, véase [¿Cuándo podemos dejar a trece personas sin elegir?](threshold/RESUMEN.md).
+Los avances posteriores alcanzan [hasta 66 personas](threshold/RESUMEN.md) y cubren también [los casos de 70 a 73](marked/RESUMEN.md).
 
 ## Qué aporta esta propuesta
 
