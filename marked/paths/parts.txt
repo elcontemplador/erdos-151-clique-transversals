@@ -1,0 +1,125 @@
+442 65 696660
+master 442 16 19316 247020544 Counter({(28, 13): 8141, (28, 14): 6611, (36, 7): 2488, (28, 15): 1964, (28, 16): 112})
+done 19316 full 247020544 K5 8823784 nodes 1329656150 entries 748641388 avoids 161803 fails 0 51.656
+Part passed core 442 in 64.8 seconds. Partial replay only.
+
+433 45 419316
+master 433 16 13287 217186304 Counter({(28, 14): 6103, (28, 13): 4810, (28, 15): 2374})
+done 13287 full 217186304 K5 7363307 nodes 1179029030 entries 595715164 avoids 71674 fails 0 40.335
+Part passed core 433 in 48.7 seconds. Partial replay only.
+
+22222 45 3689160
+master 22222 3840 439 16515072 Counter({(28, 15): 374, (28, 16): 65})
+done 439 full 16515072 K5 418338 nodes 113547300 entries 90499432 avoids 1017 fails 0 4.707
+Part passed core 22222 in 43.9 seconds. Partial replay only.
+
+level 10, endpoints 8 cuts 8
+level 10, endpoints 54 cuts 32
+level 10, endpoints 522 cuts 46
+level 10, endpoints 333 cuts 64
+level 10, endpoints 432 cuts 46
+level 10, endpoints 433 cuts 201
+level 10, endpoints 442 cuts 178
+level 10, endpoints 22222 cuts 185
+extra eight-edge inputs 44
+target 8 size rows 6056628 detailed placements 624 profiles 342
+level eight passed 342
+All seven-vertex links admit spokes.
+Part passed base in 144.0 seconds. Partial replay only.
+
+narrow 6 isolated edge profiles 0
+narrow 8 isolated edge profiles 0
+narrow 54 isolated edge profiles 0
+narrow 522 isolated edge profiles 0
+narrow 333 isolated edge profiles 0
+narrow 432 isolated edge profiles 0
+narrow 433 isolated edge profiles 0
+narrow 442 isolated edge profiles 4
+narrow 22222 isolated edge profiles 0
+Part passed narrow in 1.1 seconds. Partial replay only.
+
+profiles 6 0 of 1 size tests 5621 detailed 0 distinct 0 difficult 0 full 0
+Part passed profiles 6 in 0.1 seconds. Partial replay only.
+
+profiles 8 0 of 1 size tests 103905 detailed 368 distinct 349 difficult 2 full 0
+Part passed profiles 8 in 25.9 seconds. Partial replay only.
+
+profiles 54 0 of 1 size tests 217970 detailed 2046 distinct 1976 difficult 17 full 0
+Part passed profiles 54 in 151.0 seconds. Partial replay only.
+
+profiles 522 0 of 1 size tests 78180 detailed 1158 distinct 1107 difficult 4 full 0
+Part passed profiles 522 in 92.2 seconds. Partial replay only.
+
+profiles 333 0 of 1 size tests 23431 detailed 47 distinct 35 difficult 1 full 0
+Part passed profiles 333 in 3.7 seconds. Partial replay only.
+
+profiles 432 0 of 1 size tests 129910 detailed 713 distinct 666 difficult 4 full 0
+Part passed profiles 432 in 48.7 seconds. Partial replay only.
+
+profiles 22222 0 of 1 size tests 2794 detailed 211 distinct 189 difficult 1 full 0
+Part passed profiles 22222 in 52.6 seconds. Partial replay only.
+
+profiles 442 0 of 12 size tests 21904 detailed 588 distinct 603 difficult 12 full 2
+  full profile 442 (3, 4, 4, 1, 6, (3, 12, 48, 132, 272, 768, 2056))
+  full profile 442 (4, 3, 3, 1, 6, (3, 20, 96, 132, 288, 768, 1040))
+Part passed profiles 442 0 12 in 101.4 seconds. Partial replay only.
+
+profiles 442 1 of 12 size tests 22121 detailed 573 distinct 579 difficult 9 full 0
+Part passed profiles 442 1 12 in 87.0 seconds. Partial replay only.
+
+profiles 442 2 of 12 size tests 22050 detailed 563 distinct 568 difficult 4 full 0
+Part passed profiles 442 2 12 in 74.3 seconds. Partial replay only.
+
+profiles 442 3 of 12 size tests 21890 detailed 605 distinct 603 difficult 8 full 0
+Part passed profiles 442 3 12 in 83.4 seconds. Partial replay only.
+
+profiles 442 4 of 12 size tests 22107 detailed 459 distinct 465 difficult 6 full 2
+  full profile 442 (4, 3, 3, 0, 6, (3, 20, 40, 132, 192, 264, 544))
+  full profile 442 (4, 3, 3, 0, 6, (3, 20, 96, 136, 160, 272, 768))
+Part passed profiles 442 4 12 in 52.7 seconds. Partial replay only.
+
+profiles 442 5 of 12 size tests 22065 detailed 606 distinct 610 difficult 4 full 0
+Part passed profiles 442 5 12 in 69.1 seconds. Partial replay only.
+
+profiles 442 6 of 12 size tests 21921 detailed 523 distinct 534 difficult 2 full 1
+  full profile 442 (4, 3, 3, 2, 6, (3, 20, 40, 132, 264, 1040, 2304))
+Part passed profiles 442 6 12 in 66.5 seconds. Partial replay only.
+
+profiles 442 7 of 12 size tests 21996 detailed 611 distinct 628 difficult 7 full 0
+Part passed profiles 442 7 12 in 78.0 seconds. Partial replay only.
+
+profiles 442 8 of 12 size tests 22085 detailed 621 distinct 633 difficult 4 full 1
+  full profile 442 (4, 3, 3, 0, 6, (3, 20, 96, 136, 144, 288, 768))
+Part passed profiles 442 8 12 in 67.0 seconds. Partial replay only.
+
+profiles 442 9 of 12 size tests 21838 detailed 553 distinct 553 difficult 6 full 0
+Part passed profiles 442 9 12 in 62.4 seconds. Partial replay only.
+
+profiles 442 10 of 12 size tests 22117 detailed 553 distinct 566 difficult 11 full 0
+Part passed profiles 442 10 12 in 94.3 seconds. Partial replay only.
+
+profiles 442 11 of 12 size tests 22149 detailed 680 distinct 692 difficult 8 full 1
+  full profile 442 (4, 3, 3, 0, 6, (3, 20, 96, 132, 264, 288, 528))
+Part passed profiles 442 11 12 in 67.7 seconds. Partial replay only.
+
+profiles 433 0 of 6 size tests 48314 detailed 348 distinct 340 difficult 5 full 1
+  full profile 433 (2, 5, 5, 0, 6, (5, 10, 48, 129, 258, 528, 1536))
+Part passed profiles 433 0 6 in 52.8 seconds. Partial replay only.
+
+profiles 433 1 of 6 size tests 47943 detailed 489 distinct 474 difficult 8 full 0
+Part passed profiles 433 1 6 in 42.8 seconds. Partial replay only.
+
+profiles 433 2 of 6 size tests 48551 detailed 410 distinct 412 difficult 4 full 0
+Part passed profiles 433 2 6 in 49.0 seconds. Partial replay only.
+
+profiles 433 3 of 6 size tests 47770 detailed 474 distinct 455 difficult 11 full 1
+  full profile 433 (3, 4, 4, 1, 6, (9, 18, 36, 129, 258, 516, 2056))
+Part passed profiles 433 3 6 in 83.6 seconds. Partial replay only.
+
+profiles 433 4 of 6 size tests 48153 detailed 394 distinct 384 difficult 8 full 1
+  full profile 433 (2, 5, 5, 4, 4, (5, 10, 129, 258, 12288, 20480, 40960))
+Part passed profiles 433 4 6 in 61.1 seconds. Partial replay only.
+
+profiles 433 5 of 6 size tests 47977 detailed 569 distinct 552 difficult 5 full 1
+  full profile 433 (2, 5, 5, 2, 5, (5, 10, 48, 129, 258, 4112, 12288))
+Part passed profiles 433 5 6 in 85.2 seconds. Partial replay only.

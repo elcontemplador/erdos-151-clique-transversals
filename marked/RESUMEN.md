@@ -10,7 +10,7 @@ La [nueva demostración](SEVENTY.md) da una respuesta afirmativa para **70 perso
 
 El reto era encontrar catorce personas a las que dejar fuera de una selección de representantes, o demostrar que se puede simplificar la red sin perder ningún grupo. En la nueva prueba podemos dejar fuera a dos personas que se conocen. Eso exige controlar a sus conocidos comunes. La clave es que, al elegir por separado a los vecinos que queremos conservar, a veces ya hemos descartado parte de esos conocidos comunes. Contarlo con cuidado nos permite reservar suficientes personas para el paso final.
 
-Una vez aplicadas las reglas quedan diez configuraciones locales. El programa comprueba si lo que tendría que ocurrir en un extremo de cada relación es compatible con lo que ocurre en el otro. Las diez fallan. Tanto los argumentos como los programas están disponibles para revisión. La ampliación aún no cuenta con dictamen externo.
+Una vez aplicadas las reglas quedan diez configuraciones locales. El programa comprueba si lo que tendría que ocurrir en un extremo de cada relación es compatible con lo que ocurre en el otro. Las diez fallan. El [primer dictamen de Erdős Problem a Day](https://erdosproblemaday.com/submission/94iu2c) es **PARTIAL**. El revisor de IA completó cinco de las seis etapas sin encontrar errores. Quedaron pendientes el cálculo principal de caminos y parte de la demostración escrita. Hemos publicado [los registros completos y una manera de repetir el cálculo por partes](paths/REPLAY.md).
 
 [Cómo se eligen los vecinos](paths/RESERVES.md) · [Programa final](paths/dense70.py) · [Instrucciones](SEVENTY.md#5-reproduction-and-scope)
 
@@ -36,4 +36,4 @@ Demostramos que esa selección de relaciones es posible a partir de 71 personas 
 
 Para 72, el argumento consigue reservar 41 plazas para una elección final de diez personas. Al pasar a 71 corríamos el riesgo de quedarnos con 40. Para recuperar esa plaza usamos dos candidatos alternativos. Si las dos elecciones crean a la vez el mismo obstáculo, una conexión con la persona descartada demuestra que el grupo que parecía bloquear la elección todavía puede ampliarse. Entonces ya no cuenta como grupo que haya que cubrir por separado y desaparece el obstáculo.
 
-La [demostración](SEVENTY_ONE.md) incluye los programas y sus recuentos. La última comprobación descarta los 39 tipos de configuración local que quedaban. Es un resultado parcial revisado internamente. Falta un dictamen externo sobre esta ampliación. El problema general sigue abierto.
+La [demostración](SEVENTY_ONE.md) incluye los programas y sus recuentos. La última comprobación descarta los 39 tipos de configuración local que quedaban. El dictamen anterior corresponde a la vía conjunta para 70 a 73. Esta vía separada para 71 se revisó internamente. El problema general sigue abierto.

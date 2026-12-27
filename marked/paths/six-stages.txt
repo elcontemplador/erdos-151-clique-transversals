@@ -1,0 +1,280 @@
+
+Running ../threshold/links13.py
+
+Running marks.py
+
+Running paths/controls.py
+degree 3 graphs 1 failed 0 states 0
+degree 4 graphs 2 failed 0 states 0
+degree 5 graphs 8 failed 0 states 0
+degree 6 graphs 41 failed 0 states 0
+endpoints 2 1 1
+endpoints 3 2 1
+endpoints 4 7 4
+endpoints 5 22 7
+endpoints 6 117 20
+degree 7 graphs 285 failed 0 states 0
+unrestricted six-cycle rejected, checked all nine chord restrictions
+endpoints 7 836 200
+small instances passed 20 rejected 60 wrong totals rejected 3
+Checked paths/controls.py seconds 3.7
+
+Running paths/check.py
+level 10, endpoints 8 cuts 8
+level 10, endpoints 54 cuts 32
+level 10, endpoints 522 cuts 46
+degree 8 graphs 3339 failed 52 states 393
+level 10, endpoints 333 cuts 64
+level 10, endpoints 432 cuts 46
+level 10, endpoints 433 cuts 201
+level 10, endpoints 442 cuts 178
+endpoints 8 10430 7541
+union test 10 2 14
+target 6 size rows 7096 detailed placements 0 profiles 0
+cut rounds 0 cuts 0 link profiles 0
+degree 9 graphs 3135 failed 222 states 4083
+level 10, endpoints 22222 cuts 185
+extra eight-edge inputs 44
+target 8 size rows 2761034 detailed placements 114 profiles 49
+cut rounds 61 cuts 15925 link profiles 0
+degree 10 graphs 2340 failed 198 states 4041
+degree 11 graphs 683 failed 40 states 507
+degree 12 graphs 97 failed 3 states 18
+target 10 size rows 3214010 detailed placements 2233 profiles 748
+degree 13 graphs 10 failed 0 states 0
+round 515 9042
+round 119 3545
+round 93 3429
+round 92 3405
+(8, 10, ()) 2
+(8, 11, ()) 1
+(8, 12, ()) 1
+(8, 12, ((3, 3, 4),)) 1
+(8, 13, ((3, 4, 4), (3, 4, 4))) 1
+(9, 11, ()) 1
+(9, 12, ()) 8
+(9, 13, ()) 8
+(9, 13, ((3, 3, 4),)) 1
+(10, 11, ()) 1
+(10, 12, ()) 9
+(10, 13, ()) 39
+(10, 13, ((3, 3, 4),)) 4
+(11, 12, ()) 1
+(11, 13, ()) 12
+(12, 13, ()) 2
+equality 14 163
+equality 2 87
+equality 1 12
+equality 0 0
+Link test passed.
+Checked ../threshold/links13.py seconds 79.4
+
+Running patterns70.py
+(3, 5, 6, 9, 10, 12, 17, 18, 20, 24) [4, 4, 4, 4, 4]
+(3, 5, 9, 14, 17, 22, 26) [4, 4, 3, 3, 3]
+(3, 12, 21, 22, 25, 26) [3, 3, 3, 3, 4]
+(7, 11, 21, 26, 28) [3, 3, 3, 3, 3]
+Four trace patterns.
+Checked patterns70.py seconds 0.7
+
+Running paths/twosets.py
+index | endpoint tests | cuts | sizes | detailed | profiles | unresolved | seconds
+0 9 0 1226 0 0 0 0.0
+1 1 0 4813 0 0 0 0.1
+2 1 0 3547 0 0 0 0.1
+3 1 0 3809 0 0 0 0.1
+4 1 0 4561 6 4 0 0.5
+5 1 0 2889 0 0 0 0.1
+6 1 0 1088 0 0 0 0.0
+7 1 0 748 0 0 0 0.0
+8 1 0 5731 6 5 0 0.5
+9 1 0 29174 109 98 0 7.4
+10 1 0 31686 9 6 0 1.3
+11 1 1 51873 12 8 0 2.0
+12 1 1 30645 6 4 0 1.3
+13 1 1 26530 6 4 0 1.1
+14 1 2 26518 21 15 0 2.1
+cut rounds 2568 cuts 347749 link profiles 1
+Marked reduction verified.
+Checked marks.py seconds 97.6
+
+Running supply.py --cycle-only
+15 1 0 30332 6 4 0 1.5
+spokes with three common neighbours 202
+Checked supply.py --cycle-only seconds 3.1
+
+Running paths/dense70.py
+16 1 0 25863 21 15 0 2.0
+order | spare | cap | initial | after selection | pairs | retained | by size | seconds
+17 1 0 29673 3 2 0 0.6
+18 1 2 16911 0 0 0 0.3
+19 1 0 18623 3 2 0 0.4
+20 1 0 7934 0 0 0 0.1
+21 1 0 16162 16 13 0 1.0
+22 7 0 27509 9 6 0 0.8
+target 8 size rows 6056628 detailed placements 624 profiles 342
+23 1 0 4539 19 14 0 0.8
+24 1 0 21099 15 12 0 1.1
+25 1 0 16015 6 5 0 0.6
+26 1 1 18015 6 4 0 0.7
+27 1 0 32746 6 4 0 1.0
+28 1 1 7835 0 0 0 0.2
+9 1 27 393 0 0 0 [] 10.9
+level eight passed 342
+All seven-vertex links admit spokes.
+shape | size tests | detailed | profiles | unresolved | full | isolated edges | seconds
+6 5621 0 0 0 0 0 0.0
+29 1 0 30774 178 163 0 9.0
+30 1 0 12575 3 2 0 0.6
+31 1 0 8999 0 0 0 0.3
+32 1 0 28968 9 6 0 1.7
+33 1 1 54861 12 8 0 3.0
+34 1 0 34190 36 27 0 3.3
+35 1 1 33249 50 42 0 4.3
+8 103905 368 349 2 0 0 19.5
+36 1 0 29428 131 117 0 8.5
+37 2 0 16145 106 95 0 5.7
+38 2 0 18174 14 12 1 1.6
+39 1 0 10762 3 2 0 0.5
+40 1 0 10105 6 5 0 0.7
+41 1 1 21410 15 12 0 1.5
+42 1 0 34480 9 6 0 1.8
+43 1 0 6484 0 0 0 0.2
+9 0 25 12942 19 40 2 [(14, 2)] 47.0
+44 1 0 19390 182 168 0 8.7
+45 1 0 34620 22 19 0 1.9
+46 1 0 9045 61 54 0 2.7
+10 1 33 307 0 0 0 [] 23.8
+47 1 5 77566 397 379 1 19.8
+48 1 7 107273 353 335 3 16.8
+49 1 6 68993 701 666 1 32.8
+50 1 3 64436 241 225 0 15.4
+54 217970 2046 1976 17 0 0 118.5
+51 1 7 38738 154 141 0 9.9
+52 1 3 100051 161 151 0 14.4
+53 1 4 38032 108 101 0 7.8
+54 1 6 200956 443 425 0 36.8
+522 78180 1158 1107 4 0 0 66.8
+333 23431 47 35 1 0 0 3.4
+55 1 9 99848 203 184 2 17.3
+56 1 4 22387 122 109 0 9.7
+57 1 5 72246 49 37 0 5.9
+58 1 4 44085 66 58 0 4.5
+59 1 9 63087 98 85 0 7.3
+60 1 7 117198 72 57 0 7.3
+432 129910 713 666 4 0 0 46.6
+61 1 6 114660 92 81 0 8.2
+62 1 5 112500 92 81 0 8.8
+63 1 3 67959 24 17 0 3.8
+64 1 5 35559 16 11 0 2.2
+65 1 9 34968 16 11 0 2.4
+66 1 7 119162 136 120 0 12.8
+67 1 6 17339 241 218 0 19.6
+68 1 3 52765 14 11 0 3.2
+69 1 1 26664 14 11 0 2.1
+70 1 1 7197 0 0 0 0.4
+71 1 4 29791 0 0 0 1.2
+72 1 7 52784 14 11 0 3.2
+73 1 4 11409 14 11 0 1.4
+74 1 1 12129 0 0 0 0.6
+75 1 5 19880 0 0 0 0.9
+76 1 1 7008 0 0 0 0.4
+77 1 0 763 0 0 0 2.6
+78 1 2 23474 47 37 0 4.4
+10 0 22 19802 4 2 2 [(14, 2)] 268.7
+11 1 40 152 0 0 0 [] 49.1
+79 1 2 131549 740 713 2 55.8
+80 1 4 116796 1898 1846 10 98.7
+81 1 1 50548 349 331 0 15.8
+82 1 5 37512 180 170 0 7.9
+433 288708 2684 2527 41 4 0 279.3
+83 1 3 130332 522 502 0 30.7
+84 1 0 211849 928 902 3 58.2
+85 1 4 126952 470 446 0 27.0
+86 1 3 207865 558 541 0 35.7
+87 1 3 121935 270 254 0 16.6
+88 1 3 76289 49 37 0 6.0
+89 1 3 112564 949 918 0 48.3
+90 1 2 124842 268 247 2 20.6
+91 1 5 126068 137 121 0 16.1
+92 1 2 76787 51 39 0 6.9
+93 1 1 73065 66 58 0 6.8
+94 1 4 70987 658 625 0 31.8
+95 1 1 56417 14 11 0 2.1
+96 1 2 32632 0 0 0 0.9
+97 1 3 36174 14 11 0 1.6
+98 1 1 13214 0 0 0 0.4
+99 1 7 30373 32 27 0 2.3
+100 1 0 77787 103 90 0 6.2
+101 1 0 82026 738 705 0 31.5
+102 1 1 62528 351 336 0 18.9
+103 1 0 38364 54 47 0 4.5
+104 1 2 81151 462 442 0 27.3
+105 1 1 60320 180 170 0 12.0
+106 1 0 49407 145 127 0 10.6
+107 1 0 23004 14 11 0 1.4
+108 1 0 16514 0 0 0 0.6
+109 1 65 11487 202 183 0 14.7
+110 1 44 85294 740 708 0 64.6
+111 1 57 65075 110 96 0 13.1
+112 1 35 16240 27 23 0 4.4
+11 0 18 11369 5 5 4 [(14, 3), (15, 1)] 775.3
+12 1 48 92 0 0 0 [] 72.5
+113 1 25 24145 1208 1124 9 212.2
+442 264243 6935 6829 81 7 4 723.6
+22222 2794 211 189 1 0 0 46.5
+433 45 419316
+master 433 16 13287 217186304 Counter({(28, 14): 6103, (28, 13): 4810, (28, 15): 2374})
+done 13287 full 217186304 K5 7363307 nodes 1179029030 entries 595715164 avoids 71674 fails 0 39.400
+114 1 24 101251 1838 1776 3 112.2
+442 65 696660
+master 442 16 19316 247020544 Counter({(28, 13): 8141, (28, 14): 6611, (36, 7): 2488, (28, 15): 1964, (28, 16): 112})
+done 19316 full 247020544 K5 8823784 nodes 1329656150 entries 748641388 avoids 161803 fails 0 39.482
+22222 45 3689160
+115 1 35 241607 1179 1135 1 73.4
+master 22222 3840 439 16515072 Counter({(28, 15): 374, (28, 16): 65})
+116 1 42 110625 237 214 0 16.9
+done 439 full 16515072 K5 418338 nodes 113547300 entries 90499432 avoids 1017 fails 0 5.226
+All marked path checks passed.
+Checked paths/check.py seconds 1559.0
+
+Running ../level14/order73.py
+n=73, m=486, triangles=0, independent 14-sets: 246029 independent 15-sets: 0
+Checked ../level14/order73.py seconds 5.5
+117 1 26 121847 110 96 0 10.3
+118 1 25 43451 27 23 0 3.0
+119 1 9 21525 0 0 0 0.9
+12 0 15 2500 3 3 2 [(14, 2)] 283.8
+dense links 10 states 1330
+degree 3 graphs 1 failed 0 states 0
+degree 4 graphs 2 failed 0 states 0
+degree 5 graphs 8 failed 0 states 0
+degree 6 graphs 41 failed 0 states 0
+degree 7 graphs 285 failed 0 states 0
+degree 8 graphs 3339 failed 52 states 393
+120 1 24 32405 748 705 2 60.0
+degree 9 graphs 3135 failed 222 states 4083
+degree 10 graphs 2340 failed 198 states 4041
+degree 11 graphs 683 failed 40 states 507
+degree 12 graphs 97 failed 3 states 18
+degree 13 graphs 10 failed 0 states 0
+transfer 525 10372 10
+transfer 186 3796 0
+transfer 95 3465 0
+transfer 92 3405 0
+Every link of order at least nine has at most thirteen edges.
+Checked paths/dense70.py seconds 1583.9
+121 1 23 258250 3235 3151 13 213.9
+122 1 23 59660 2847 2727 38 272.0
+123 1 14 137247 252 229 0 18.5
+124 1 33 32128 662 628 0 39.0
+125 1 10 78650 1510 1450 4 92.4
+126 1 6 42460 208 189 0 12.0
+two-set range 0 127 totals 143 744 6711858 30350 28720 95
+Checked paths/twosets.py seconds 2204.4
+
+Running paths/four.py
+triple exceptions 35 fourth placements 77651
+Checked paths/four.py seconds 14.4
+
+Completed links, marks, paths, reserves, finish, example in 2298.9 seconds.

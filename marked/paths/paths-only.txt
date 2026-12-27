@@ -1,0 +1,43 @@
+
+Running paths/controls.py
+unrestricted six-cycle rejected, checked all nine chord restrictions
+small instances passed 20 rejected 60 wrong totals rejected 3
+Checked paths/controls.py seconds 5.6
+
+Running paths/check.py
+level 10, endpoints 8 cuts 8
+level 10, endpoints 54 cuts 32
+level 10, endpoints 522 cuts 46
+level 10, endpoints 333 cuts 64
+level 10, endpoints 432 cuts 46
+level 10, endpoints 433 cuts 201
+level 10, endpoints 442 cuts 178
+level 10, endpoints 22222 cuts 185
+extra eight-edge inputs 44
+target 8 size rows 6056628 detailed placements 624 profiles 342
+level eight passed 342
+All seven-vertex links admit spokes.
+shape | size tests | detailed | profiles | unresolved | full | isolated edges | seconds
+6 5621 0 0 0 0 0 0.1
+8 103905 368 349 2 0 0 22.5
+54 217970 2046 1976 17 0 0 111.1
+522 78180 1158 1107 4 0 0 69.2
+333 23431 47 35 1 0 0 3.7
+432 129910 713 666 4 0 0 41.3
+433 288708 2684 2527 41 4 0 287.4
+442 264243 6935 6829 81 7 4 612.2
+22222 2794 211 189 1 0 0 37.6
+433 45 419316
+master 433 16 13287 217186304 Counter({(28, 14): 6103, (28, 13): 4810, (28, 15): 2374})
+done 13287 full 217186304 K5 7363307 nodes 1179029030 entries 595715164 avoids 71674 fails 0 31.766
+442 65 696660
+master 442 16 19316 247020544 Counter({(28, 13): 8141, (28, 14): 6611, (36, 7): 2488, (28, 15): 1964, (28, 16): 112})
+done 19316 full 247020544 K5 8823784 nodes 1329656150 entries 748641388 avoids 161803 fails 0 40.155
+22222 45 3689160
+master 22222 3840 439 16515072 Counter({(28, 15): 374, (28, 16): 65})
+done 439 full 16515072 K5 418338 nodes 113547300 entries 90499432 avoids 1017 fails 0 4.750
+All marked path checks passed.
+Checked paths/check.py seconds 1401.2
+
+Completed paths in 1406.8 seconds.
+Partial run. Omitted links, marks, reserves, finish, example
